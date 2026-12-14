@@ -4,15 +4,15 @@
     {
       "id": "adb",
       "name": "ADB",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "description": "PC의 adb(Android Debug Bridge)로 연결된 안드로이드 기기를 폰 패널에서 다뤄요: 기기 목록(USB, Wi-Fi, 승인 필요), PC에서 정한 버튼(화면 켜기·끄기, 홈, 뒤로, 볼륨, 스크린샷을 PC 폴더에 저장, URL 열기, 무선 연결·페어링, 재부팅)과 마지막 출력. 허용하면 adb 명령을 직접 입력해요. stDeck 연결을 끊는 명령은 언제나 막아요. 이 PC에 adb(Platform-Tools)가 있어야 해요.",
       "icon": "🤖",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "c867f2041a7e76666646ca77d0fa074121006b07f1b8688f2354568ae3972679",
-      "size": 54992,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/adb-1.0.4.zip",
-      "signature": "MEYCIQDIYrnu8UkFxw5y0p/dkpi+uRLiO8LR7K/asqyuo4JaKgIhAJPEzaxC+NAV2ClJ+GUrKuxBnVLqrteupJKVfLcL85SM",
+      "sha256": "ce92b395a8e7d223246e8dbaf240d2a0c5e074d354fe82038ca9d0843c4e2e95",
+      "size": 56506,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/adb-1.0.5.zip",
+      "signature": "MEQCIAVy3e74OhYzP0h1EYoIOpb50hnJ/6RhZza8EHvjX+SxAiAQnktOd2Oz2pjSPaRpn0M/lXhmedP4LeNMmSk+kNIwOA==",
       "permissions": [
         "commands"
       ],
@@ -25,7 +25,7 @@
         "platform-tools"
       ],
       "added": "2026-12-10",
-      "released": "2026-12-11"
+      "released": "2026-12-14"
     },
     {
       "id": "amp",
@@ -110,15 +110,15 @@
     {
       "id": "audio-devices",
       "name": "소리 장치 전환",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "PC의 기본 재생 장치(스피커, 헤드셋, 모니터)와 녹음 장치(마이크)를 폰에서 한 번에 바꿔요. 지금 기본 장치가 강조되고, 장치를 꽂거나 빼면 바로 바뀌어요. 단축키·자동화 규칙으로 이름으로 바꾸거나 출력 장치를 돌아가며 바꿀 수 있어요. Windows 전용.",
       "icon": "🎧",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "d5229525af88646b86516f3b23c80df13966737e41d93950046800083ccefc02",
-      "size": 21062,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/audio-devices-1.0.0.zip",
-      "signature": "MEYCIQCQbW50uK8HYJLkih3m/bDlyqDxAd7VdmHPl2kgQSfGCAIhANaSi3H+iTDTOLpLgOcc/9NEkNN+IWeIhRJa7tMY0HZz",
+      "sha256": "cd5007ecc1a982d2075d0467b6d94ff05b732b049df89ba14ffbca25004eeb4b",
+      "size": 22203,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/audio-devices-1.0.1.zip",
+      "signature": "MEQCIG+ARtEGCmNt8Sj/D4ZEmqI/gYhqQg+ePO+eDztItl/pAiAFIhZCSYNh1jvJEeierEkJSsRXx0AgAoHIu0CpQpEzDA==",
       "permissions": [
         "system-control"
       ],
@@ -190,15 +190,15 @@
     {
       "id": "bluetooth",
       "name": "블루투스 기기",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "description": "이 PC에 페어링된 블루투스 기기(이어폰, 헤드셋, 키보드, 마우스 …)를 폰에 보여줘요: 종류별 아이콘, 연결 상태, Windows가 아는 배터리. 이어폰·헤드폰·헤드셋·스피커 같은 오디오 기기는 패널, 단축키, 자동화 규칙에서 연결하고 끊어요. 키보드·마우스는 상태만 보여요. Windows 전용.",
       "icon": "🎧",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "20f65ad1ac92fcca0cf20912cfb8ba16840301f7e7dc3458bf36ef2eaa6139b3",
-      "size": 43051,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/bluetooth-1.0.0.zip",
-      "signature": "MEUCIQCcvGAW+B4dtIehmpsNepj36RnuB5BmrDFlOBlTBKNwwwIgO3tb/5f+V9MB6TyPyb7s5KrsGboqkiy62S3P/PgBfrQ=",
+      "sha256": "bf65d6be8c6b15c807ab5ba32c3f0d0abcba1b42a92ffac8e108a54593aac7e1",
+      "size": 44867,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/bluetooth-1.0.2.zip",
+      "signature": "MEYCIQCe11P8RaRs121nsrVL//zLKXzEW6JLMG1FXi2OozKB2QIhAIwk4tDSuQCTnjRo6sNXvL/TMZgcLzfVXe8PeC6H2Nvo",
       "permissions": [
         "system-control"
       ],
@@ -220,15 +220,15 @@
     {
       "id": "break-reminder",
       "name": "눈·자세 휴식",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "PC로 일하는 동안 쉬는 시간을 알려 줘요. 20분마다 20초 먼 곳 보기(20-20-20), 60분마다 일어나서 스트레칭. 폰에 알림(진동·소리 선택)과 카운트다운, 다 했어요·5분 뒤에 버튼, 오늘 쉰 횟수. 조용한 시간과 멈춤, 자리를 비우면(Windows: 입력 없음) 세지 않아요. 단축키·자동화 규칙으로 멈추기·다시 시작·지금 쉬기.",
       "icon": "👀",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "c7adf0b1260eda801118266535787e10a1c3555dbaf92f95562ff7f1c99eb877",
-      "size": 40156,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/break-reminder-1.0.0.zip",
-      "signature": "MEUCIFTCrkY3RU4hZzUQFjlbWxy3NWPkP+JLc+9lc0P+KEuLAiEA2BZ67hez2YwkG0qeErvMM7Tb55tDnUeSLAlJBcDfObo=",
+      "sha256": "54286bc08dd2668300f9313d8010051dc1cba00a88a9e0038d2597b34d92aef7",
+      "size": 40257,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/break-reminder-1.0.1.zip",
+      "signature": "MEUCIFQiK7nwbBNFb4UuCcdB3757OuTI1DUg22Wegw1YdKY6AiEA9k4MnLJjrFtzxcW9jRMusMU8RWUD/tr0NKjFG16ZRY4=",
       "category": "productivity",
       "tags": [
         "break",
@@ -638,15 +638,15 @@
     {
       "id": "disaster-alerts",
       "name": "재난 문자·기상 특보",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "내 시도·시군구에 온 재난문자(행정안전부 긴급재난문자)와 지금 발효 중인 기상특보(기상청)를 보여 주고, 새로 오면 패널에 알려 줘요(소리·화면 켜기 선택). 자동화 규칙 조건도 돼요. 재난안전데이터 공유플랫폼과 공공데이터포털에서 받은 내 인증키로 PC가 읽고, 키는 이 PC에만 있어요.",
       "icon": "🚨",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "4c281c587f206878eead8ad51cc37524ac6016f7a28c1e77c51aa423cf3da7fd",
-      "size": 32452,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/disaster-alerts-1.0.0.zip",
-      "signature": "MEUCIQCt5lnhTnNOq/sZiwcbsCXNr5E5ThtR1Y62IbxrWPctPwIgTpJj5y6/1PkPxJV3j4/pgyuenCEHTnhhfxmts0Apo6A=",
+      "sha256": "985bb6c7282dfcd0f1282116ee4f1449dcb50c64ab87b69a163fed2833479794",
+      "size": 32471,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/disaster-alerts-1.0.1.zip",
+      "signature": "MEYCIQDQckn/r6yD9LM0/JIrxtrFpfBE7VGNC9v9JRiSzOX3gAIhAI7SqKxsgbbAf30iL9d7LzsqBWd+ws41piwZTS5NLkqa",
       "category": "productivity",
       "tags": [
         "disaster",
@@ -688,15 +688,15 @@
     {
       "id": "docker",
       "name": "Docker",
-      "version": "1.1.0",
+      "version": "1.1.2",
       "description": "Docker·Podman 컨테이너의 상태, CPU, 메모리를 폰에서 보고, 허용하면 시작·중지·다시 시작해요. 단축키와 자동화 규칙으로도 이름이나 ID로 컨테이너를 시작·중지·다시 시작해요. 꺼진 Docker Desktop도 켤 수 있어요.",
       "icon": "🐳",
       "author": "stDeck",
       "minAgent": "0.5.11",
-      "sha256": "76c05367a682aed52debadc4e875efef5d570c1da4759ce1683e75f418c654a5",
-      "size": 30811,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/docker-1.1.0.zip",
-      "signature": "MEUCIB747YSJ+J6rlWhrsbkNi8ccl6nHETpvZbEXnq2x0NoFAiEA/uwbgxCfAQGqDL2VeSrthskVunc4M7VUXVNZ3ZzZRvo=",
+      "sha256": "1b9d74992611bda5084d5580340b4e5d998b98f44c1a35d61f24bf38a13cd708",
+      "size": 32902,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/docker-1.1.2.zip",
+      "signature": "MEYCIQCMQstwIYYSBuAUJOYoNDADhBK/znZrVdx8PvLl6b+dwAIhAN+gzQNZlozSqzKcIfxTK1KS2zdnQcXhONQmB2hssXaC",
       "permissions": [
         "commands"
       ],
@@ -736,15 +736,15 @@
     {
       "id": "epic-free-games",
       "name": "Epic 무료 게임",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Epic Games Store에서 이번 주 무료로 받을 수 있는 게임과 다음 무료 게임을 표지, 이름, 받을 수 있는 기간과 함께 보여줘요. PC가 Epic의 공개 스토어 목록을 3시간마다 읽어요. 탭하면 PC 브라우저에서 스토어 페이지를 열 수 있어요.",
       "icon": "🎁",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "dbdf4b1f87c0e681761c0aedeae44b285c8cd6a68e21e6e886ba77436a61c93a",
-      "size": 28718,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/epic-free-games-1.0.0.zip",
-      "signature": "MEQCIGP55pLto9xWZTSSQlH14ui+vZM3oehMlpX3kv4+rPCcAiAMYREyZdQTVQojuK39eq9U7V5pMsFGnxucHnZHjkJTkw==",
+      "sha256": "a04caf4080f746be699b1892e99b5f81ca1616ed05dcdd6cabfb1c706b688baa",
+      "size": 28873,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/epic-free-games-1.0.1.zip",
+      "signature": "MEUCICu+Q9gQkyAZXVKm4nnq4sCJ819yOZW0WAZNSeU9zczBAiEA1vzaZlz16+ELlk2YnD+jGq04Wx71Q/gI9E5BoE63G2g=",
       "permissions": [
         "launch"
       ],
@@ -785,15 +785,15 @@
     {
       "id": "focus",
       "name": "방해 금지",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "PC의 방해 금지(Windows 11)나 집중 지원(Windows 10)을 폰에서 켜고 꺼요. 30분, 1시간, 2시간만 켤 수도 있어요(남은 시간 표시). 단축키·자동화 규칙으로 켜기, 끄기, 전환, N분 동안 켜기. 시간이 끝나기 전에 PC 프로그램이 꺼지면 그대로 켜져 있어요. Windows 전용.",
       "icon": "🔕",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "4d7f779d505ba5f1332ad35a656d4354b8033ceaf45524f7fa7e56e8c09a591d",
-      "size": 20419,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/focus-1.0.0.zip",
-      "signature": "MEUCIBKqDRN/xZlQubDhBjYlIROZYCKLs+tpkuEo8GVlodG0AiEA0m453Z5N7Z5ceOCfS2aV3GW5yNkGKQYb2ObfJZ5jfdY=",
+      "sha256": "014e96f21f13147726ea75768b9b307f83c9aeaefa3e20457fa9785de3859d3c",
+      "size": 20463,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/focus-1.0.1.zip",
+      "signature": "MEQCIHUZVYHc/8jVzrAJjA32M83vssvWPHsAS4EECn0DbzNCAiByBmoLL3hS1jRxPNfi1VHJyAGTG6r5UfDuImqa70pGVw==",
       "permissions": [
         "system-control"
       ],
@@ -817,15 +817,15 @@
     {
       "id": "fork",
       "name": "Fork",
-      "version": "1.3.1",
+      "version": "1.3.3",
       "description": "Fork Git 클라이언트의 저장소를 폰에서 봐요: 브랜치, 앞섬·뒤처짐, 커밋하지 않은 변경, 커밋 그래프(Fork처럼 브랜치·태그와 함께)와 바뀐 파일. 가져오기(fetch), 허용하면 당겨오기(pull), PC의 Fork에서 열기(단축키로도). 자동화 규칙에 '원격에 새 커밋이 있으면' 같은 조건을 더해요. 이 PC에 git이 있어야 해요.",
       "icon": "🍴",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "a3e153b9799130e8d6c2daab964c6c3417c4c96063b3d99175dc3f2449bb8ae8",
-      "size": 80060,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fork-1.3.1.zip",
-      "signature": "MEQCIG0P9R1up08QNCWvVlTsVuTwqHEvXzlJ4/PNlLykBf80AiAbcwS+pSiv03/cvqHFGY30hfsjs2hYSD5VmT+YEuQHdA==",
+      "sha256": "183fa0012afcca7860ba2a6c44f665b35c854dbd2c1528d401e564f826d428d0",
+      "size": 81421,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fork-1.3.3.zip",
+      "signature": "MEYCIQDH9eHD8fZ7k4fX1C6ktbtm0WJh+IPqgqDbuJ36wEiSegIhAJ8UJEBbQBtff1kcrPXpukwr6PABg0CT8cBV/jremzKx",
       "permissions": [
         "commands"
       ],
@@ -874,15 +874,15 @@
     {
       "id": "fuel-prices",
       "name": "주유소 가격",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "오피넷(한국석유공사)에서 내 지역이나 내 위치 근처의 가장 싼 주유소, 즐겨찾는 주유소의 가격, 전국·시도 평균과 오늘 등락을 보여 줘요. 휘발유·경유·고급휘발유·LPG·등유. 오피넷에서 무료로 받은 내 인증키로 PC가 하루 몇 번만 읽고, 키는 이 PC에만 있어요.",
       "icon": "⛽",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "88732376f7e698f484953a8f591bb206970b68f81b42ecc1eb5cc8bbb9d18cd4",
-      "size": 39518,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fuel-prices-1.0.0.zip",
-      "signature": "MEUCIAtCArrTsK6ksD605zYG82aaBwdCoxrn1mX4hpCkjYxjAiEAtL0MW7ihCatAvhFayjVicG2fAzZ/R69G18vTNtZMeE4=",
+      "sha256": "81539f29903acb6a643977ed0fa07d5a993cb9a54885453ee0299d192a332716",
+      "size": 39542,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fuel-prices-1.0.1.zip",
+      "signature": "MEUCIGis8qIpMaa8UsAAtPwqCCV4pAtaXikpqm2LM5kvd/U5AiEAoUoRUPw7VhGKgYWK8SnVhwP5Adt937sF8f1eXLgoQbo=",
       "category": "productivity",
       "tags": [
         "fuel",
@@ -978,15 +978,15 @@
     {
       "id": "gitlab",
       "name": "GitLab",
-      "version": "1.6.0",
+      "version": "1.6.1",
       "description": "GitLab 위젯. 내가 연·리뷰할 머지 요청, 내 이슈, 프로젝트별 파이프라인, 마일스톤, 이슈 보드 중 보고 싶은 것을 골라 리스트나 그리드로, 원하는 크기로 보여줘요. 누르면 GitLab처럼 자세히 봐요: 마일스톤과 이슈 보드는 열로 나눈 보드, 파이프라인은 단계와 작업, 작업은 로그까지. 단축키·자동화 규칙으로 파이프라인과 작업을 다시 실행·취소해요(api 범위 토큰). gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있어요.",
       "icon": "🦊",
       "author": "stDeck",
       "minAgent": "0.5.11",
-      "sha256": "c1a831c8067e22cededaa671790f0b9f8f92b25dddab64b1c2935fa5ffee2a5c",
-      "size": 105229,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.6.0.zip",
-      "signature": "MEUCIQDnKIL+97leSX6cgk84Y55UErxsiCp2UMV3RBRWYHTcqgIgbfAYjwm288EKVU02kleRqObnacUoH5Nm2OBy8cqqgjY=",
+      "sha256": "0a457e844193909ed3fcde345a6e979c52d3e3013080646e414e84982889c99a",
+      "size": 105944,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.6.1.zip",
+      "signature": "MEUCIQD0Db44q+Xj/KPgW541hfnqolz74THlqVc+JNf/ClZQYgIgUIyBdrzIVJc5vxGcDJ5AH5thP/pg1exSkM4WZ+tmZzs=",
       "category": "dev",
       "tags": [
         "gitlab",
@@ -1057,15 +1057,15 @@
     {
       "id": "habits",
       "name": "습관 트래커",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "description": "매일 하는 습관을 패널에서 큰 버튼으로 체크해요. 요일(매일·평일·월수금)과 하루 목표 횟수(물 8잔), 연속 기록(스트릭), 한 습관의 한 달 달력 히트맵. 어제 것까지 고칠 수 있어요. 기록은 이 PC에 1년 보관. 자동화 규칙: '정한 시각까지 안 했으면', 단축키로 이름으로 체크.",
       "icon": "✅",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "f670d457f49b0e15722ccaaf85a4ab32146451d1401f1f3748804740a7d3a98b",
-      "size": 23896,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/habits-1.0.0.zip",
-      "signature": "MEYCIQDnzrcOwq8x6GDWHGDLq0tl9pqUG9pAgrFxXe94JK+mEgIhAPS26s8VdwIgDWpCOqgyfDfgl0rt9yES6SsS5darpu1Y",
+      "sha256": "8c2d55de3de801eb5488c2f32c7963287cc8c3a7bfebe44b34f52b3439e720e5",
+      "size": 24967,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/habits-1.0.2.zip",
+      "signature": "MEUCIEU/vmfj37xY2O6Z1h3Byk33lQP7JPeLVqhdHsVM9x30AiEAqlyMrEXKcX2NSVjC3uibQh2nXQaXxMPePx0RTqTTpMw=",
       "category": "productivity",
       "tags": [
         "habits",
@@ -1106,15 +1106,15 @@
     {
       "id": "jandi",
       "name": "잔디",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "잔디(JANDI) 토픽에 미리 적어 둔 메시지를 버튼 하나로 보내요(출근, 점심, 퇴근 …). 잔디의 공개 API는 웹훅뿐이라 메시지를 읽지는 못하고 Incoming Webhook으로 보내기만 해요. 자동화 규칙과 키에서도 보낼 수 있어요. 웹훅 주소는 이 PC에만 있어요.",
       "icon": "🌱",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "f82a04f162ec3d8fac3e097b0974e740c5bc14100a54d9d78a23be4ca0d2ec82",
-      "size": 32636,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/jandi-1.0.0.zip",
-      "signature": "MEYCIQCWP/oyyo0SD1YE1N0v+R7BW1BGB5qnQ5tchbEnJQBhvAIhAPaUbCp/k914sssS3He1CbaCvS2uz67wXlkbGS9IVqdA",
+      "sha256": "6218c991f044c604575d68b3b39ee6ac6dfcd543571a0f0c8c99e1beb26a7a0b",
+      "size": 33248,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/jandi-1.0.1.zip",
+      "signature": "MEUCIQDtkQYkbvvV6oJSfDVrbeQ6b5cse+tOViaV6DNoRHlB7wIgFzadpXSb56SKfrx1lg7xGQ2pikXuN/IXbBgGZF3bmcY=",
       "category": "productivity",
       "tags": [
         "jandi",
@@ -1124,7 +1124,7 @@
         "메신저"
       ],
       "added": "2026-12-10",
-      "released": "2026-12-10"
+      "released": "2026-12-14"
     },
     {
       "id": "jenkins",
@@ -1881,15 +1881,15 @@
     {
       "id": "lotto",
       "name": "로또 6/45",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "내 번호(10줄까지)를 최근 회차 당첨 번호와 맞춰 보고 몇 개 맞았는지, 몇 등인지 보여줘요. 당첨 번호는 설정에서 직접 넣어요(동행복권은 공개 API가 없고 약관이 자동 조회를 금지해요). 추첨이 끝났는데 번호를 넣지 않았으면 알려 줘요.",
       "icon": "🎱",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "f5fb1329bdd9766144db35f93325bebe085bccd24333cb3c10251a7248ac635f",
-      "size": 27914,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/lotto-1.0.0.zip",
-      "signature": "MEYCIQD9aj5rEK4RlRWCexwcXHQSIyP1cADG97eunT/h9gXYFQIhAKh4LF/Zrsn67pe7trGeFoywkMoYnS9SWFplZvGAGvAe",
+      "sha256": "95583486051049eace1e3d4aa61771c7ebf08d100ca4d1cbd607fc492a00501d",
+      "size": 27999,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/lotto-1.0.1.zip",
+      "signature": "MEUCIEHCOk4qc4t7G6zt0/aI0RfBJOtPADJ9BSnwlbdXuV5JAiEA2+d8zt62V531fawNJyyCwwJM1k8eIhSZvXKfHHS3T5E=",
       "permissions": [
         "launch"
       ],
@@ -2029,15 +2029,15 @@
     {
       "id": "monitors",
       "name": "모니터 제어",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "description": "PC에 연결된 모니터의 밝기·대비·입력을 폰에서 바꿔요(DDC/CI, Twinkle Tray처럼). 모니터마다 밝기 슬라이더와 입력 전환 버튼(HDMI·DP 코드는 설정에서), 단축키·자동화 규칙으로 밝기 정하기·올리기·내리기, 입력 바꾸기, 모니터 끄기. 노트북 내장 화면은 Windows 밝기로 조절해요. 모니터 메뉴에서 DDC/CI가 켜져 있어야 해요. Windows 전용.",
       "icon": "🔆",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "5f7342135b01014458daccbcf7ac57802e494e6eeeb204f28661c012deea83d8",
-      "size": 45912,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/monitors-1.0.0.zip",
-      "signature": "MEUCIQDSKDBwRgeZfq87W/VUKj7RiDAH/anAnn6tVrfti7mw5AIgWZs1XG+OPey12+swzQ6noA8nqyk+BCcvOXYfea12D0o=",
+      "sha256": "c382adcc41d4dbc12ad46e1d3f9581331c3b721a405cd894c5d536ee5ebc66a4",
+      "size": 48428,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/monitors-1.0.2.zip",
+      "signature": "MEUCIBozNcl1G8wWz1/qkFQUqCbwTwW+BZLNE+oq36OmlTgQAiEA7R5NEcYr1/IUS55IjUY1wRJPoO9hFUPLoWvDFft9FO4=",
       "permissions": [
         "system-control"
       ],
@@ -2546,15 +2546,15 @@
     {
       "id": "printers",
       "name": "프린터",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "PC에 설치된 프린터의 상태(준비됨, 오프라인, 용지 없음, 용지 걸림, 토너 부족 등 Windows가 알려주는 대로)와 인쇄 대기열을 폰에서 봐요. 작업 취소, 모두 취소, 일시정지·재개, 기본 프린터 바꾸기를 확인 한 번 더 눌러서 해요. 단축키·자동화 규칙 동작과 '프린터 오류', '인쇄가 멈추면' 조건도 있어요. Windows 전용.",
       "icon": "🖨️",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "6f34232854d46eb4ef2fc6d74faf2ca1dc8fb4a1047d11fa91c516867cfb613d",
-      "size": 41844,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/printers-1.0.0.zip",
-      "signature": "MEUCIBA8orPKvwzGdA4hhVhUUCXbuBB+tO/MAaJXUkLGiT4yAiEAj+eiDjkkVWT2PhkzmI6vsiNzgrS5xccYscAdjImVYfA=",
+      "sha256": "ff95934e4e22d0033f8b64f888e2248aacad0d5189646ae584141053de834fd8",
+      "size": 42798,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/printers-1.0.1.zip",
+      "signature": "MEUCIFygsZ7J50H7SWSlkWPOiXi3lYmRjGr8cjgc1H/wbQZiAiEA08r31CGErxBNEsG520xJSW9sBrZHKBQdDdHl4AuMyzI=",
       "permissions": [
         "system-control"
       ],
@@ -2755,15 +2755,15 @@
     {
       "id": "slack",
       "name": "Slack",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Slack 위젯. 읽지 않은 멘션과 DM 수·목록을 보고, 상태(회의 중, 자리 비움, 점심 …)와 방해 금지를 폰에서 바꿔요. 내 Slack 앱의 사용자 토큰(xoxp)을 써요. 토큰은 이 PC에만 있고 폰은 개수, 이름, 미리보기만 받아요.",
       "icon": "💬",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "ff41c895121e36a66fdddba3d71fe93a7e20663b26ee97ff336176392fbc206a",
-      "size": 50661,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/slack-1.0.0.zip",
-      "signature": "MEUCIClbm7wcDDegBRBmwojvVktuhQRlK+PqobtcqJ4QoLUDAiEA3Xr7Ceg/fTFgYmGoVzMjuwX2LMD+Oa/oClajY5CiWHI=",
+      "sha256": "285ff3edea7dd1511a2ad2e7fbe287c434ae570634969fd297ddf376bce43895",
+      "size": 51241,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/slack-1.0.1.zip",
+      "signature": "MEYCIQC9gz9bu6xGj0ISmhHcfvDOJKuLJ72sxAaklT4cpI8RdQIhAPiBiwoykA/hWF/nqiVY3ioblORSFnmpJfNeWNq2Cmkp",
       "category": "productivity",
       "tags": [
         "slack",
@@ -2774,7 +2774,7 @@
         "메신저"
       ],
       "added": "2026-12-10",
-      "released": "2026-12-10"
+      "released": "2026-12-14"
     },
     {
       "id": "smartthings",
@@ -3151,15 +3151,15 @@
     {
       "id": "virtual-desktops",
       "name": "가상 데스크톱",
-      "version": "1.0.0",
+      "version": "1.0.2",
       "description": "Windows 가상 데스크톱을 폰에서 봐요: 데스크톱 목록과 지금 데스크톱을 보여주고, 누르면 그 데스크톱으로 가요. 다음·이전 데스크톱, 새 데스크톱도 위젯 버튼이나 단축키로 해요. Windows의 기본 키(Win+Ctrl+방향키)로 바꿔요. 다른 앱의 창을 다른 데스크톱으로 옮기는 기능은 없어요. Windows만.",
       "icon": "🗂️",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "a78f64c02544b32bc2028972845a52525f94832a991638ae8376ee730300a36a",
-      "size": 18467,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/virtual-desktops-1.0.0.zip",
-      "signature": "MEUCIDDJOIpcxUj8KuhBKiHANHR69LLc8bn7K/Sm+h8GgpZpAiEA+kPbBe7cutWktMnfV0yyvV0lj3TnrOZ6i/foasSWWuw=",
+      "sha256": "ead4b9f34da533a1ce97e6c89cdfc79d769c9e0496463f4783b57b74bd63a547",
+      "size": 19360,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/virtual-desktops-1.0.2.zip",
+      "signature": "MEQCIB/6nceA4IX6wk41+hRdTSEEUG8iDMM8JOBMlkQIveTmAiANP4MiH3/gzElBcbYpROpaUmsaoIpT9GlXMX8PuE5a9w==",
       "permissions": [
         "system-control",
         "input"
@@ -3231,17 +3231,18 @@
     {
       "id": "whencode",
       "name": "WHENCODE",
-      "version": "1.0.2",
-      "description": "WHENCODE 앱과 연결해요: 열린 대화의 상태(작업 중, 승인 대기)를 보여 주고, 버튼으로 창 보이기, 홈, 분할 보기, 사용량 새로고침, 명령 팔레트 명령(계정 전환 등)을 실행해요. WHENCODE 설정에서 'Stream Deck bridge'를 켜 주세요.",
+      "version": "1.0.3",
+      "description": "WHENCODE 앱과 연결해요: 열린 대화의 상태(작업 중, 승인 대기)를 보여 주고, 버튼으로 창 보이기, 홈, 분할 보기, 사용량 새로고침, 명령 팔레트 명령(계정 전환 등)을 실행해요. WHENCODE 설정에서 'Stream Deck bridge'를 켜 주세요. 창이 숨어 있으면 단축키로 다시 보이게 해요.",
       "icon": "⌘",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "20d0e4bd54a15404946124dab668168b679507985074a3ffafdc91452cdfb5f5",
-      "size": 20135,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/whencode-1.0.2.zip",
-      "signature": "MEUCICXPhFi3stK7pt87cs5S0ruKn8nLsM8xgdv51qu1R4QwAiEAtdsoS8XVj4estzQJHwwWxw7M02Ri2yJDjjnOObKu0Hk=",
+      "sha256": "2b576617714deb64919f08367062aa7442f90c847dd9b45dab82798a7215390e",
+      "size": 22492,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/whencode-1.0.3.zip",
+      "signature": "MEYCIQCx+QzWuNPUsn9fXAsUp+5Q/Uob3SkiP8tjxD1DLu8dYgIhAIUugfurNuhYCdJw294Kw9aSDTkt2G9eLmg9A8tti3RZ",
       "permissions": [
-        "input"
+        "input",
+        "processes"
       ],
       "category": "ai",
       "tags": [
@@ -3250,22 +3251,22 @@
         "conversations",
         "account"
       ],
+      "downloads": 8,
       "added": "2026-12-08",
-      "released": "2026-12-10",
-      "downloads": 8
+      "released": "2026-12-14"
     },
     {
       "id": "window-layouts",
       "name": "창 배치 프리셋",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "'코딩', '회의'처럼 이름을 붙인 창 배치를 한 번에 되살려요. 설정 카드에서 지금 화면의 창 배치(모니터, 위치, 최대화)를 저장하고, 위젯 버튼이나 단축키로 적용해요. 열려 있지 않은 앱은 정한 단축키로 실행할 수 있어요. 관리자 권한으로 실행 중인 창은 옮기지 못해 건너뛰어요. Windows만.",
       "icon": "🪟",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "661ae7cacce384a7af4ad7ce952e2e76f9817a4639282454913bff4f14dffc12",
-      "size": 32836,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/window-layouts-1.0.0.zip",
-      "signature": "MEYCIQDzBWtSR+C47ODXO1NWY7CYr5z1jf/1m1jjXZHAsYlFNQIhAJb/WtgGXzfOxJwhLyk1yOUz603kais8maRCaSbb5tXP",
+      "sha256": "60eb1dbce803b47ce12e972a8366fb55866455945c261d3b38f9c6d500c98f93",
+      "size": 33374,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/window-layouts-1.0.1.zip",
+      "signature": "MEQCIHNU0ABeM/322N68aNCyYidTHAYdkIfxyZ6fkf9DcIWsAiAq+JXdsCCOytnhPUjOffEbf/pen2/GOZcX8X00ifYiYg==",
       "permissions": [
         "system-control",
         "launch"
@@ -3394,15 +3395,15 @@
     {
       "id": "youtube-feed",
       "name": "YouTube 새 영상",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "내가 적은 YouTube 채널의 새 영상을 썸네일, 제목, 채널, 올린 시간과 함께 보여주고 아직 안 본 영상은 표시해요. API 키 없이 채널마다 공개 피드를 읽어요(기본 30분마다). 탭하면 PC 브라우저에서 영상을 열 수 있어요. 라이브 방송은 'YouTube 라이브' 플러그인이에요.",
       "icon": "📺",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "641eea3ec8ebae25546a6340550b41ef18ec54343111840318fa50a56b3390ee",
-      "size": 32823,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/youtube-feed-1.0.0.zip",
-      "signature": "MEUCIGTelan3ItMR7HQFARxeSYFZH2kjHyRnXP7jioMibiZnAiEA+WQtjSF4nSXmWbwPLjivr0Wjy5Ce8vdJoNHQix2kPdE=",
+      "sha256": "3e41ccece4561b7c5269047821143fab034b03e92a803e2f2b2b7deb3b247a6b",
+      "size": 32991,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/youtube-feed-1.0.1.zip",
+      "signature": "MEYCIQCxjLYRKL9jmpt7MQuGU3JJwgY+DGSAJVkdP4VoFIWUdgIhAL8Oh+Hs3HH4umq+k9bwz5CQeOR/jlUFKY+feS7nY1kr",
       "permissions": [
         "launch"
       ],
@@ -3446,5 +3447,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-14T04:12:38Z"
+  "updated": "2026-12-14T08:44:15Z"
 }
