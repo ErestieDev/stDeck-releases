@@ -108,6 +108,40 @@
       "released": "2026-12-08"
     },
     {
+      "id": "audio-devices",
+      "name": "소리 장치 전환",
+      "version": "1.0.0",
+      "description": "PC의 기본 재생 장치(스피커, 헤드셋, 모니터)와 녹음 장치(마이크)를 폰에서 한 번에 바꿔요. 지금 기본 장치가 강조되고, 장치를 꽂거나 빼면 바로 바뀌어요. 단축키·자동화 규칙으로 이름으로 바꾸거나 출력 장치를 돌아가며 바꿀 수 있어요. Windows 전용.",
+      "icon": "🎧",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "d5229525af88646b86516f3b23c80df13966737e41d93950046800083ccefc02",
+      "size": 21062,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/audio-devices-1.0.0.zip",
+      "signature": "MEYCIQCQbW50uK8HYJLkih3m/bDlyqDxAd7VdmHPl2kgQSfGCAIhANaSi3H+iTDTOLpLgOcc/9NEkNN+IWeIhRJa7tMY0HZz",
+      "permissions": [
+        "system-control"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "audio",
+        "sound",
+        "output",
+        "speaker",
+        "headset",
+        "microphone",
+        "default device",
+        "소리",
+        "스피커",
+        "헤드셋"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "azure-devops",
       "name": "Azure DevOps",
       "version": "1.0.0",
@@ -152,6 +186,36 @@
       ],
       "added": "2026-12-10",
       "released": "2026-12-10"
+    },
+    {
+      "id": "bluetooth",
+      "name": "블루투스 기기",
+      "version": "1.0.0",
+      "description": "이 PC에 페어링된 블루투스 기기(이어폰, 헤드셋, 키보드, 마우스 …)를 폰에 보여줘요: 종류별 아이콘, 연결 상태, Windows가 아는 배터리. 이어폰·헤드폰·헤드셋·스피커 같은 오디오 기기는 패널, 단축키, 자동화 규칙에서 연결하고 끊어요. 키보드·마우스는 상태만 보여요. Windows 전용.",
+      "icon": "🎧",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "20f65ad1ac92fcca0cf20912cfb8ba16840301f7e7dc3458bf36ef2eaa6139b3",
+      "size": 43051,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/bluetooth-1.0.0.zip",
+      "signature": "MEUCIQCcvGAW+B4dtIehmpsNepj36RnuB5BmrDFlOBlTBKNwwwIgO3tb/5f+V9MB6TyPyb7s5KrsGboqkiy62S3P/PgBfrQ=",
+      "permissions": [
+        "system-control"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "bluetooth",
+        "블루투스",
+        "earbuds",
+        "headset",
+        "battery",
+        "connect"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "camera",
@@ -567,15 +631,15 @@
     {
       "id": "docker",
       "name": "Docker",
-      "version": "1.0.0",
-      "description": "Docker·Podman 컨테이너의 상태, CPU, 메모리를 폰에서 보고, 허용하면 시작·중지·다시 시작해요. 꺼진 Docker Desktop도 켤 수 있어요.",
+      "version": "1.1.0",
+      "description": "Docker·Podman 컨테이너의 상태, CPU, 메모리를 폰에서 보고, 허용하면 시작·중지·다시 시작해요. 단축키와 자동화 규칙으로도 이름이나 ID로 컨테이너를 시작·중지·다시 시작해요. 꺼진 Docker Desktop도 켤 수 있어요.",
       "icon": "🐳",
       "author": "stDeck",
       "minAgent": "0.5.11",
-      "sha256": "032f191f951a664cf5b5e61a82a41c4128cf148002df6b51cc7cbc4c410b1c41",
-      "size": 27006,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/docker-1.0.0.zip",
-      "signature": "MEYCIQDK2o6Iy7GAmc0e58Vpzk8P9zpj4eMZZlDGj1MWN5U7oAIhAMXRcBYdtmzr4ISVNhtXe4D2Rn6VlcV4xUkqlAR61Y8J",
+      "sha256": "76c05367a682aed52debadc4e875efef5d570c1da4759ce1683e75f418c654a5",
+      "size": 30811,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/docker-1.1.0.zip",
+      "signature": "MEUCIB747YSJ+J6rlWhrsbkNi8ccl6nHETpvZbEXnq2x0NoFAiEA/uwbgxCfAQGqDL2VeSrthskVunc4M7VUXVNZ3ZzZRvo=",
       "permissions": [
         "commands"
       ],
@@ -585,9 +649,9 @@
         "podman",
         "containers"
       ],
+      "downloads": 2,
       "added": "2026-12-10",
-      "released": "2026-12-10",
-      "downloads": 2
+      "released": "2026-12-14"
     },
     {
       "id": "elegoo",
@@ -635,17 +699,49 @@
       "released": "2026-12-10"
     },
     {
+      "id": "focus",
+      "name": "방해 금지",
+      "version": "1.0.0",
+      "description": "PC의 방해 금지(Windows 11)나 집중 지원(Windows 10)을 폰에서 켜고 꺼요. 30분, 1시간, 2시간만 켤 수도 있어요(남은 시간 표시). 단축키·자동화 규칙으로 켜기, 끄기, 전환, N분 동안 켜기. 시간이 끝나기 전에 PC 프로그램이 꺼지면 그대로 켜져 있어요. Windows 전용.",
+      "icon": "🔕",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "4d7f779d505ba5f1332ad35a656d4354b8033ceaf45524f7fa7e56e8c09a591d",
+      "size": 20419,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/focus-1.0.0.zip",
+      "signature": "MEUCIBKqDRN/xZlQubDhBjYlIROZYCKLs+tpkuEo8GVlodG0AiEA0m453Z5N7Z5ceOCfS2aV3GW5yNkGKQYb2ObfJZ5jfdY=",
+      "permissions": [
+        "system-control"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "do not disturb",
+        "focus assist",
+        "dnd",
+        "notifications",
+        "quiet hours",
+        "방해 금지",
+        "집중 지원",
+        "알림"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "fork",
       "name": "Fork",
-      "version": "1.1.0",
-      "description": "Fork Git 클라이언트의 저장소를 폰에서 봐요: 브랜치, 앞섬·뒤처짐, 커밋하지 않은 변경, 커밋 그래프(Fork처럼 브랜치·태그와 함께)와 바뀐 파일. 가져오기(fetch), 허용하면 당겨오기(pull), PC의 Fork에서 열기. 자동화 규칙에 '원격에 새 커밋이 있으면' 같은 조건을 더해요. 이 PC에 git이 있어야 해요.",
+      "version": "1.2.0",
+      "description": "Fork Git 클라이언트의 저장소를 폰에서 봐요: 브랜치, 앞섬·뒤처짐, 커밋하지 않은 변경, 커밋 그래프(Fork처럼 브랜치·태그와 함께)와 바뀐 파일. 가져오기(fetch), 허용하면 당겨오기(pull), PC의 Fork에서 열기(단축키로도). 자동화 규칙에 '원격에 새 커밋이 있으면' 같은 조건을 더해요. 이 PC에 git이 있어야 해요.",
       "icon": "🍴",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "cf10684ee2208d43cb72559fddb1fa33ce096da3437a9d65d0cce0773c04a395",
-      "size": 76822,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fork-1.1.0.zip",
-      "signature": "MEQCIHnyNepGY424xG7d1OGqhx3cfNRrOdPyHW9mahf08lb7AiB+5Wa1+um3DGIYsDquXGAPD4ulDgz9VfNAavuoRBITYg==",
+      "sha256": "b9c8cd5672e32e9c8e017a6a2a12a0b49b65b509ea64342ff16adb33511ece4c",
+      "size": 79433,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fork-1.2.0.zip",
+      "signature": "MEUCIQChQYa9bVuyFE47BTY6XGLwsu0Uv9WztlApR2Y15aiepQIgMdY7uYstW61pdLbjnHH148iObhIDhxbWFqTnLsJu/08=",
       "permissions": [
         "commands"
       ],
@@ -659,7 +755,7 @@
       ],
       "downloads": 2,
       "added": "2026-12-10",
-      "released": "2026-12-10"
+      "released": "2026-12-14"
     },
     {
       "id": "fps-monitor",
@@ -771,15 +867,15 @@
     {
       "id": "gitlab",
       "name": "GitLab",
-      "version": "1.5.0",
-      "description": "GitLab 위젯. 내가 연·리뷰할 머지 요청, 내 이슈, 프로젝트별 파이프라인, 마일스톤, 이슈 보드 중 보고 싶은 것을 골라 리스트나 그리드로, 원하는 크기로 보여줘요. 누르면 GitLab처럼 자세히 봐요: 마일스톤과 이슈 보드는 열로 나눈 보드, 파이프라인은 단계와 작업, 작업은 로그까지. gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있어요.",
+      "version": "1.6.0",
+      "description": "GitLab 위젯. 내가 연·리뷰할 머지 요청, 내 이슈, 프로젝트별 파이프라인, 마일스톤, 이슈 보드 중 보고 싶은 것을 골라 리스트나 그리드로, 원하는 크기로 보여줘요. 누르면 GitLab처럼 자세히 봐요: 마일스톤과 이슈 보드는 열로 나눈 보드, 파이프라인은 단계와 작업, 작업은 로그까지. 단축키·자동화 규칙으로 파이프라인과 작업을 다시 실행·취소해요(api 범위 토큰). gitlab.com이나 직접 운영하는 서버 모두 돼요. 주소·토큰은 이 PC에만 있어요.",
       "icon": "🦊",
       "author": "stDeck",
       "minAgent": "0.5.11",
-      "sha256": "438e810fad0f95dfe6737ccb5a1a37452c36d14ddd40055428ca2c541c00e3ac",
-      "size": 99229,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.5.0.zip",
-      "signature": "MEQCIFwTsmZGndmzlHmACJ5BWcWD7ahLm6HUf3i1nW+Jcl/QAiAyMmJhPrzpn62F0aa8HJALsDlW6MEfG6O6qoYS7CXChA==",
+      "sha256": "c1a831c8067e22cededaa671790f0b9f8f92b25dddab64b1c2935fa5ffee2a5c",
+      "size": 105229,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gitlab-1.6.0.zip",
+      "signature": "MEUCIQDnKIL+97leSX6cgk84Y55UErxsiCp2UMV3RBRWYHTcqgIgbfAYjwm288EKVU02kleRqObnacUoH5Nm2OBy8cqqgjY=",
       "category": "dev",
       "tags": [
         "gitlab",
@@ -792,7 +888,37 @@
       ],
       "downloads": 1,
       "added": "2026-12-10",
-      "released": "2026-12-11"
+      "released": "2026-12-14"
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "version": "1.0.0",
+      "description": "Gmail 위젯. 받은편지함(또는 고른 라벨)의 읽지 않은 메일 수와 최근 메일의 보낸 사람, 제목, 시간을 보여주고, 누르면 본문을 글자로 열어요. 내 Google Cloud 데스크톱 앱으로 읽기 전용 로그인해요. 로그인 정보는 이 PC에만 있고 폰은 위젯에 보이는 메일만 받아요.",
+      "icon": "📧",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "b884e4a9895cec8ff1eeacf629712df62dc679aa3a0ce949c240214f54cac334",
+      "size": 66350,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/gmail-1.0.0.zip",
+      "signature": "MEYCIQD3x1pW9Iyasu0HlsKfcgagsFX0ByZ3y590hzOM8EVkgAIhAKJVGaEIPoPmuNRoqR+ZcNvevh34jPvqw5L59/kWa9i/",
+      "permissions": [
+        "oauth",
+        "launch"
+      ],
+      "category": "productivity",
+      "tags": [
+        "gmail",
+        "google",
+        "mail",
+        "email",
+        "inbox",
+        "메일",
+        "지메일",
+        "받은편지함"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "grok",
@@ -1706,6 +1832,42 @@
       "released": "2026-12-08"
     },
     {
+      "id": "monitors",
+      "name": "모니터 제어",
+      "version": "1.0.0",
+      "description": "PC에 연결된 모니터의 밝기·대비·입력을 폰에서 바꿔요(DDC/CI, Twinkle Tray처럼). 모니터마다 밝기 슬라이더와 입력 전환 버튼(HDMI·DP 코드는 설정에서), 단축키·자동화 규칙으로 밝기 정하기·올리기·내리기, 입력 바꾸기, 모니터 끄기. 노트북 내장 화면은 Windows 밝기로 조절해요. 모니터 메뉴에서 DDC/CI가 켜져 있어야 해요. Windows 전용.",
+      "icon": "🔆",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "5f7342135b01014458daccbcf7ac57802e494e6eeeb204f28661c012deea83d8",
+      "size": 45912,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/monitors-1.0.0.zip",
+      "signature": "MEUCIQDSKDBwRgeZfq87W/VUKj7RiDAH/anAnn6tVrfti7mw5AIgWZs1XG+OPey12+swzQ6noA8nqyk+BCcvOXYfea12D0o=",
+      "permissions": [
+        "system-control"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "monitor",
+        "display",
+        "brightness",
+        "contrast",
+        "ddc",
+        "ddc/ci",
+        "input",
+        "hdmi",
+        "displayport",
+        "twinkle tray",
+        "모니터",
+        "밝기"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "mqtt",
       "name": "MQTT",
       "version": "1.0.0",
@@ -2570,6 +2732,36 @@
       "released": "2026-12-08"
     },
     {
+      "id": "virtual-desktops",
+      "name": "가상 데스크톱",
+      "version": "1.0.0",
+      "description": "Windows 가상 데스크톱을 폰에서 봐요: 데스크톱 목록과 지금 데스크톱을 보여주고, 누르면 그 데스크톱으로 가요. 다음·이전 데스크톱, 새 데스크톱도 위젯 버튼이나 단축키로 해요. Windows의 기본 키(Win+Ctrl+방향키)로 바꿔요. 다른 앱의 창을 다른 데스크톱으로 옮기는 기능은 없어요. Windows만.",
+      "icon": "🗂️",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "a78f64c02544b32bc2028972845a52525f94832a991638ae8376ee730300a36a",
+      "size": 18467,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/virtual-desktops-1.0.0.zip",
+      "signature": "MEUCIDDJOIpcxUj8KuhBKiHANHR69LLc8bn7K/Sm+h8GgpZpAiEA+kPbBe7cutWktMnfV0yyvV0lj3TnrOZ6i/foasSWWuw=",
+      "permissions": [
+        "system-control",
+        "input"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "windows",
+        "virtual desktop",
+        "desktop",
+        "workspace",
+        "가상 데스크톱"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "wallpaper-engine",
       "name": "Wallpaper Engine",
       "version": "1.0.0",
@@ -2644,6 +2836,37 @@
       "added": "2026-12-08",
       "released": "2026-12-10",
       "downloads": 8
+    },
+    {
+      "id": "window-layouts",
+      "name": "창 배치 프리셋",
+      "version": "1.0.0",
+      "description": "'코딩', '회의'처럼 이름을 붙인 창 배치를 한 번에 되살려요. 설정 카드에서 지금 화면의 창 배치(모니터, 위치, 최대화)를 저장하고, 위젯 버튼이나 단축키로 적용해요. 열려 있지 않은 앱은 정한 단축키로 실행할 수 있어요. 관리자 권한으로 실행 중인 창은 옮기지 못해 건너뛰어요. Windows만.",
+      "icon": "🪟",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "661ae7cacce384a7af4ad7ce952e2e76f9817a4639282454913bff4f14dffc12",
+      "size": 32836,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/window-layouts-1.0.0.zip",
+      "signature": "MEYCIQDzBWtSR+C47ODXO1NWY7CYr5z1jf/1m1jjXZHAsYlFNQIhAJb/WtgGXzfOxJwhLyk1yOUz603kais8maRCaSbb5tXP",
+      "permissions": [
+        "system-control",
+        "launch"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "windows",
+        "window",
+        "layout",
+        "monitor",
+        "workspace",
+        "창 배치"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "windows-notifications",
@@ -2778,5 +3001,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-11T09:18:12Z"
+  "updated": "2026-12-14T01:01:31Z"
 }
