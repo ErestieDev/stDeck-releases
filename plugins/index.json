@@ -218,6 +218,36 @@
       "released": "2026-12-14"
     },
     {
+      "id": "break-reminder",
+      "name": "눈·자세 휴식",
+      "version": "1.0.0",
+      "description": "PC로 일하는 동안 쉬는 시간을 알려 줘요. 20분마다 20초 먼 곳 보기(20-20-20), 60분마다 일어나서 스트레칭. 폰에 알림(진동·소리 선택)과 카운트다운, 다 했어요·5분 뒤에 버튼, 오늘 쉰 횟수. 조용한 시간과 멈춤, 자리를 비우면(Windows: 입력 없음) 세지 않아요. 단축키·자동화 규칙으로 멈추기·다시 시작·지금 쉬기.",
+      "icon": "👀",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "c7adf0b1260eda801118266535787e10a1c3555dbaf92f95562ff7f1c99eb877",
+      "size": 40156,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/break-reminder-1.0.0.zip",
+      "signature": "MEUCIFTCrkY3RU4hZzUQFjlbWxy3NWPkP+JLc+9lc0P+KEuLAiEA2BZ67hez2YwkG0qeErvMM7Tb55tDnUeSLAlJBcDfObo=",
+      "category": "productivity",
+      "tags": [
+        "break",
+        "eye strain",
+        "20-20-20",
+        "stretch",
+        "posture",
+        "health",
+        "reminder",
+        "휴식",
+        "눈 건강",
+        "스트레칭",
+        "자세",
+        "알림"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "camera",
       "name": "카메라",
       "version": "1.0.0",
@@ -606,6 +636,33 @@
       "released": "2026-12-08"
     },
     {
+      "id": "disaster-alerts",
+      "name": "재난 문자·기상 특보",
+      "version": "1.0.0",
+      "description": "내 시도·시군구에 온 재난문자(행정안전부 긴급재난문자)와 지금 발효 중인 기상특보(기상청)를 보여 주고, 새로 오면 패널에 알려 줘요(소리·화면 켜기 선택). 자동화 규칙 조건도 돼요. 재난안전데이터 공유플랫폼과 공공데이터포털에서 받은 내 인증키로 PC가 읽고, 키는 이 PC에만 있어요.",
+      "icon": "🚨",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "4c281c587f206878eead8ad51cc37524ac6016f7a28c1e77c51aa423cf3da7fd",
+      "size": 32452,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/disaster-alerts-1.0.0.zip",
+      "signature": "MEUCIQCt5lnhTnNOq/sZiwcbsCXNr5E5ThtR1Y62IbxrWPctPwIgTpJj5y6/1PkPxJV3j4/pgyuenCEHTnhhfxmts0Apo6A=",
+      "category": "productivity",
+      "tags": [
+        "disaster",
+        "emergency alert",
+        "weather warning",
+        "재난문자",
+        "긴급재난문자",
+        "기상특보",
+        "안전안내",
+        "호우",
+        "폭설"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "discord",
       "name": "디스코드",
       "version": "1.0.0",
@@ -675,6 +732,33 @@
       ],
       "added": "2026-12-10",
       "released": "2026-12-10"
+    },
+    {
+      "id": "epic-free-games",
+      "name": "Epic 무료 게임",
+      "version": "1.0.0",
+      "description": "Epic Games Store에서 이번 주 무료로 받을 수 있는 게임과 다음 무료 게임을 표지, 이름, 받을 수 있는 기간과 함께 보여줘요. PC가 Epic의 공개 스토어 목록을 3시간마다 읽어요. 탭하면 PC 브라우저에서 스토어 페이지를 열 수 있어요.",
+      "icon": "🎁",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "dbdf4b1f87c0e681761c0aedeae44b285c8cd6a68e21e6e886ba77436a61c93a",
+      "size": 28718,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/epic-free-games-1.0.0.zip",
+      "signature": "MEQCIGP55pLto9xWZTSSQlH14ui+vZM3oehMlpX3kv4+rPCcAiAMYREyZdQTVQojuK39eq9U7V5pMsFGnxucHnZHjkJTkw==",
+      "permissions": [
+        "launch"
+      ],
+      "category": "media",
+      "tags": [
+        "epic",
+        "epic games",
+        "free games",
+        "무료 게임",
+        "게임",
+        "에픽게임즈"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "flashforge",
@@ -786,6 +870,33 @@
       ],
       "added": "2026-12-10",
       "released": "2026-12-10"
+    },
+    {
+      "id": "fuel-prices",
+      "name": "주유소 가격",
+      "version": "1.0.0",
+      "description": "오피넷(한국석유공사)에서 내 지역이나 내 위치 근처의 가장 싼 주유소, 즐겨찾는 주유소의 가격, 전국·시도 평균과 오늘 등락을 보여 줘요. 휘발유·경유·고급휘발유·LPG·등유. 오피넷에서 무료로 받은 내 인증키로 PC가 하루 몇 번만 읽고, 키는 이 PC에만 있어요.",
+      "icon": "⛽",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "88732376f7e698f484953a8f591bb206970b68f81b42ecc1eb5cc8bbb9d18cd4",
+      "size": 39518,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fuel-prices-1.0.0.zip",
+      "signature": "MEUCIAtCArrTsK6ksD605zYG82aaBwdCoxrn1mX4hpCkjYxjAiEAtL0MW7ihCatAvhFayjVicG2fAzZ/R69G18vTNtZMeE4=",
+      "category": "productivity",
+      "tags": [
+        "fuel",
+        "gas station",
+        "opinet",
+        "주유소",
+        "기름값",
+        "휘발유",
+        "경유",
+        "LPG",
+        "오피넷"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "gemini-cli",
@@ -942,6 +1053,34 @@
       ],
       "added": "2026-12-08",
       "released": "2026-12-10"
+    },
+    {
+      "id": "habits",
+      "name": "습관 트래커",
+      "version": "1.0.0",
+      "description": "매일 하는 습관을 패널에서 큰 버튼으로 체크해요. 요일(매일·평일·월수금)과 하루 목표 횟수(물 8잔), 연속 기록(스트릭), 한 습관의 한 달 달력 히트맵. 어제 것까지 고칠 수 있어요. 기록은 이 PC에 1년 보관. 자동화 규칙: '정한 시각까지 안 했으면', 단축키로 이름으로 체크.",
+      "icon": "✅",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "f670d457f49b0e15722ccaaf85a4ab32146451d1401f1f3748804740a7d3a98b",
+      "size": 23896,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/habits-1.0.0.zip",
+      "signature": "MEYCIQDnzrcOwq8x6GDWHGDLq0tl9pqUG9pAgrFxXe94JK+mEgIhAPS26s8VdwIgDWpCOqgyfDfgl0rt9yES6SsS5darpu1Y",
+      "category": "productivity",
+      "tags": [
+        "habits",
+        "habit tracker",
+        "streak",
+        "daily",
+        "routine",
+        "check-off",
+        "습관",
+        "루틴",
+        "스트릭",
+        "체크"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "home-assistant",
@@ -1107,6 +1246,36 @@
       ],
       "added": "2026-12-10",
       "released": "2026-12-10"
+    },
+    {
+      "id": "kr-live",
+      "name": "치지직·SOOP 라이브",
+      "version": "1.0.0",
+      "description": "즐겨 보는 치지직·SOOP 스트리머가 방송 중인지 폰에서 봐요: 제목, 시청자 수, 카테고리, 썸네일. 누르면 PC에서 방송을 열고, 방송을 시작하면 알려 줘요. 두 서비스의 공식 오픈 API를 내 클라이언트 ID로 써요. 키는 이 PC에만 있어요.",
+      "icon": "📡",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "0e72c967a2ae861580f0003ce0ab7f56562cee6c3ca7ef5a94a723fafd2169e0",
+      "size": 44711,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/kr-live-1.0.0.zip",
+      "signature": "MEQCIBbVUhwgDHrEstb4Q3Aku9EFjYvcoAZaLcxXS0OF6EP+AiBWY71xNtnxASjnOubgVD8XSsqkpnWQeDCZi6NEj9ypAw==",
+      "permissions": [
+        "launch"
+      ],
+      "category": "media",
+      "tags": [
+        "chzzk",
+        "soop",
+        "afreecatv",
+        "live",
+        "streaming",
+        "치지직",
+        "숲",
+        "아프리카TV",
+        "방송 알림"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "kubernetes",
@@ -1710,6 +1879,32 @@
       "downloads": 9
     },
     {
+      "id": "lotto",
+      "name": "로또 6/45",
+      "version": "1.0.0",
+      "description": "내 번호(10줄까지)를 최근 회차 당첨 번호와 맞춰 보고 몇 개 맞았는지, 몇 등인지 보여줘요. 당첨 번호는 설정에서 직접 넣어요(동행복권은 공개 API가 없고 약관이 자동 조회를 금지해요). 추첨이 끝났는데 번호를 넣지 않았으면 알려 줘요.",
+      "icon": "🎱",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "f5fb1329bdd9766144db35f93325bebe085bccd24333cb3c10251a7248ac635f",
+      "size": 27914,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/lotto-1.0.0.zip",
+      "signature": "MEYCIQD9aj5rEK4RlRWCexwcXHQSIyP1cADG97eunT/h9gXYFQIhAKh4LF/Zrsn67pe7trGeFoywkMoYnS9SWFplZvGAGvAe",
+      "permissions": [
+        "launch"
+      ],
+      "tags": [
+        "lotto",
+        "lottery",
+        "로또",
+        "복권",
+        "당첨 번호",
+        "6/45"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "lyrics",
       "name": "가사",
       "version": "1.0.0",
@@ -1889,6 +2084,38 @@
       ],
       "added": "2026-12-08",
       "released": "2026-12-08"
+    },
+    {
+      "id": "naver-mail",
+      "name": "네이버 메일",
+      "version": "1.0.0",
+      "description": "네이버 메일 위젯. IMAP으로 받은메일함(또는 고른 메일함)의 읽지 않은 메일 수와 최근 메일의 보낸 사람, 제목, 시간을 보여주고, 누르면 본문을 글자로 열어요. 네이버 아이디와 애플리케이션 비밀번호로 로그인해요. 서버를 바꾸면 다음·카카오 메일, 네이트 같은 다른 IMAP 메일도 돼요. 읽기만 하고 읽음 표시도 바꾸지 않아요. 비밀번호는 이 PC에만 있어요.",
+      "icon": "✉️",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "c695c39542f7856d3ba930c4dba8b564510c963459b7211a43a4cf884f1da839",
+      "size": 83222,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/naver-mail-1.0.0.zip",
+      "signature": "MEUCIC6tfTbYHZf5uFvGa6+vyh7g8HTJVA9domkYeX7lOl47AiEApm16kg6eRuVmZa0EzI6cyTAyhGLQJSEqnxrkdL+/m6k=",
+      "category": "productivity",
+      "tags": [
+        "naver",
+        "mail",
+        "email",
+        "imap",
+        "inbox",
+        "daum",
+        "kakao",
+        "nate",
+        "네이버",
+        "메일",
+        "네이버메일",
+        "받은메일함",
+        "다음메일",
+        "카카오메일"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "naver-works",
@@ -2100,6 +2327,42 @@
       "released": "2026-12-10"
     },
     {
+      "id": "pc-cleanup",
+      "name": "PC 정리",
+      "version": "1.0.0",
+      "description": "드라이브마다 남은 공간(기준보다 적으면 빨간색), 휴지통과 임시 폴더 크기를 보여주고, 폰에서 한 번 더 확인한 뒤 휴지통을 비우거나 24시간 지난 임시 파일을 지워요. 사용 중인 파일과 링크는 건드리지 않아요. 단축키·자동화 규칙 동작과 '드라이브 공간이 부족하면' 조건도 있어요. Windows 전용.",
+      "icon": "🧹",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "620ed53b57a253cdad2a72dc4cc44230b9a9f02a48cce6a86d197de7d4680de1",
+      "size": 30336,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/pc-cleanup-1.0.0.zip",
+      "signature": "MEUCIH/xRgPjzVxSkOmsDlEYnKPvC9AiI8H0/4A4gdB85XRbAiEAks78j7rSQlCZxkQaUmoSVxyR2Wf+ZcpX4QmLwXsr8v4=",
+      "permissions": [
+        "system-control"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "disk",
+        "cleanup",
+        "free space",
+        "recycle bin",
+        "temp",
+        "storage",
+        "drive",
+        "디스크",
+        "정리",
+        "휴지통",
+        "임시 파일",
+        "용량"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "pc-listen",
       "name": "PC 소리 듣기",
       "version": "1.0.0",
@@ -2148,6 +2411,40 @@
       ],
       "added": "2026-12-08",
       "released": "2026-12-08"
+    },
+    {
+      "id": "pc-usage",
+      "name": "PC 사용 시간",
+      "version": "1.0.0",
+      "description": "오늘 PC를 얼마나 썼는지, 어떤 프로그램을 얼마나 썼는지 보여줘요. 자리에 있을 때만 세요: 키보드·마우스를 몇 분 동안 쓰지 않거나 화면이 잠기면 멈춰요. 지난 7일 막대그래프와 '오늘 PC 사용이 N시간을 넘으면' 자동화 조건도 있어요. 기록은 이 PC에만 35일 남아요. Windows 전용.",
+      "icon": "⏱️",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "994e91000119cbf32ce2278d26a1d63e1043ac9b7dac9e4bc38d500954e2bd33",
+      "size": 20968,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/pc-usage-1.0.0.zip",
+      "signature": "MEQCICzxz8Cr/9AMgSG18f/3Lkdm9v2VbYgOkKIGhJnKywnfAiAB7CcS81x8S17kmcTUrddBORry5Fn4gMwvfFFYYq89fQ==",
+      "permissions": [
+        "processes",
+        "system-control"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "screen time",
+        "usage",
+        "time tracking",
+        "apps",
+        "activity",
+        "productivity",
+        "사용 시간",
+        "스크린 타임",
+        "앱 사용"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "philips-hue",
@@ -2247,6 +2544,41 @@
       "released": "2026-12-11"
     },
     {
+      "id": "printers",
+      "name": "프린터",
+      "version": "1.0.0",
+      "description": "PC에 설치된 프린터의 상태(준비됨, 오프라인, 용지 없음, 용지 걸림, 토너 부족 등 Windows가 알려주는 대로)와 인쇄 대기열을 폰에서 봐요. 작업 취소, 모두 취소, 일시정지·재개, 기본 프린터 바꾸기를 확인 한 번 더 눌러서 해요. 단축키·자동화 규칙 동작과 '프린터 오류', '인쇄가 멈추면' 조건도 있어요. Windows 전용.",
+      "icon": "🖨️",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "6f34232854d46eb4ef2fc6d74faf2ca1dc8fb4a1047d11fa91c516867cfb613d",
+      "size": 41844,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/printers-1.0.0.zip",
+      "signature": "MEUCIBA8orPKvwzGdA4hhVhUUCXbuBB+tO/MAaJXUkLGiT4yAiEAj+eiDjkkVWT2PhkzmI6vsiNzgrS5xccYscAdjImVYfA=",
+      "permissions": [
+        "system-control"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "category": "system",
+      "tags": [
+        "printer",
+        "print queue",
+        "spooler",
+        "toner",
+        "ink",
+        "paper",
+        "default printer",
+        "프린터",
+        "인쇄",
+        "대기열",
+        "토너"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "prusa",
       "name": "Prusa",
       "version": "1.0.0",
@@ -2344,6 +2676,33 @@
       "added": "2026-12-09",
       "released": "2026-12-09",
       "downloads": 2
+    },
+    {
+      "id": "school-info",
+      "name": "학교 급식·시간표",
+      "version": "1.0.0",
+      "description": "NEIS 교육정보 개방 포털에서 우리 학교의 오늘·내일 급식(칼로리, 알레르기 번호는 빼거나 보이기), 학년·반 시간표(초·중·고), 다가오는 학사일정을 보여 줘요. 설정에서 학교 이름으로 찾아요. 키 없이도 되고, NEIS에서 받은 내 인증키를 넣으면 빠짐없이 읽어요. 키는 이 PC에만 있어요.",
+      "icon": "🏫",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "70371ca1547503fc3f01cd099b83cb14ecbe0f3787f485bb768f20055a6d46cc",
+      "size": 32687,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/school-info-1.0.0.zip",
+      "signature": "MEQCICkjaNSfX2wvrul/2CPpFPfivFWUSwoa7T2n8O0tVxQAAiBdmLk6n4HvgLLkYZB+PT8pqBIuak17HIyDo1+j01k8WQ==",
+      "category": "productivity",
+      "tags": [
+        "school",
+        "meal",
+        "timetable",
+        "neis",
+        "학교",
+        "급식",
+        "시간표",
+        "학사일정",
+        "나이스"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "sentry",
@@ -2463,6 +2822,64 @@
       ],
       "added": "2026-12-08",
       "released": "2026-12-10"
+    },
+    {
+      "id": "speed-test",
+      "name": "인터넷 속도 측정",
+      "version": "1.0.0",
+      "description": "버튼 한 번으로 PC의 인터넷 속도(핑·지터, 다운로드·업로드 Mbps)를 Cloudflare 속도 측정 서버로 재요. 측정하는 동안 폰에 진행 상황이 보이고, 최근 30번의 기록을 작은 그래프로 보여줘요. 데이터 한도(기본 200 MB)를 넘지 않고, 데이터 요금제 연결에서는 허용하기 전까지 재지 않아요. 예약 측정과 '속도가 느리면' 규칙 조건도 있어요.",
+      "icon": "📶",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "9e2f95e9c0c6b8f99c75b6b8a34c1fb42c8f5c4e6fba807ab7fd7eb506070904",
+      "size": 62311,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/speed-test-1.0.0.zip",
+      "signature": "MEUCIQCLzNLUoL0koZFe8neSP6hdrzpzzb3VQf7oQUhCUe+e+wIgYEf0F3TmqdFD6EUrJgjm97eBMx79QFkhwcRvIxstHS8=",
+      "category": "system",
+      "tags": [
+        "speed test",
+        "internet",
+        "bandwidth",
+        "download",
+        "upload",
+        "ping",
+        "latency",
+        "jitter",
+        "cloudflare",
+        "속도 측정",
+        "인터넷 속도",
+        "핑"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
+      "id": "sports-scores",
+      "name": "스포츠 경기",
+      "version": "1.0.0",
+      "description": "내 팀의 오늘 경기와 실시간 점수를 폰에서 봐요: 시작 시간, 점수, 이닝·분, 시작·득점·종료 알림. 해외 축구(프리미어리그·라리가·분데스리가 등)는 football-data.org 무료 토큰, KBO·K리그1은 TheSportsDB 유료 키로 읽어요. 키는 이 PC에만 있어요.",
+      "icon": "🏟️",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "93a9cb63cc0734e58755a307995f239fe9ad00f5d84cd125276e554e8fe69e34",
+      "size": 46415,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/sports-scores-1.0.0.zip",
+      "signature": "MEUCIHBVS3c58fAqHi7w5mkGVC6Q2xrBeJ6gfSRMQaGTCKvJAiEAr1S27hmstDmLAGqEg6vqmI2FtMxhIoXsyBiQfkKlu0Y=",
+      "category": "media",
+      "tags": [
+        "sports",
+        "scores",
+        "football",
+        "baseball",
+        "KBO",
+        "K League",
+        "EPL",
+        "야구",
+        "축구",
+        "실시간 점수"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
     },
     {
       "id": "spotify",
@@ -2975,6 +3392,34 @@
       "downloads": 1
     },
     {
+      "id": "youtube-feed",
+      "name": "YouTube 새 영상",
+      "version": "1.0.0",
+      "description": "내가 적은 YouTube 채널의 새 영상을 썸네일, 제목, 채널, 올린 시간과 함께 보여주고 아직 안 본 영상은 표시해요. API 키 없이 채널마다 공개 피드를 읽어요(기본 30분마다). 탭하면 PC 브라우저에서 영상을 열 수 있어요. 라이브 방송은 'YouTube 라이브' 플러그인이에요.",
+      "icon": "📺",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "641eea3ec8ebae25546a6340550b41ef18ec54343111840318fa50a56b3390ee",
+      "size": 32823,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/youtube-feed-1.0.0.zip",
+      "signature": "MEUCIGTelan3ItMR7HQFARxeSYFZH2kjHyRnXP7jioMibiZnAiEA+WQtjSF4nSXmWbwPLjivr0Wjy5Ce8vdJoNHQix2kPdE=",
+      "permissions": [
+        "launch"
+      ],
+      "category": "media",
+      "tags": [
+        "youtube",
+        "videos",
+        "subscriptions",
+        "rss",
+        "유튜브",
+        "새 영상",
+        "구독"
+      ],
+      "added": "2026-12-14",
+      "released": "2026-12-14"
+    },
+    {
       "id": "youtube-live",
       "name": "YouTube 라이브",
       "version": "1.0.0",
@@ -3001,5 +3446,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-14T01:59:20Z"
+  "updated": "2026-12-14T04:12:38Z"
 }
