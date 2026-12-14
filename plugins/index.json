@@ -733,15 +733,15 @@
     {
       "id": "fork",
       "name": "Fork",
-      "version": "1.3.0",
+      "version": "1.3.1",
       "description": "Fork Git 클라이언트의 저장소를 폰에서 봐요: 브랜치, 앞섬·뒤처짐, 커밋하지 않은 변경, 커밋 그래프(Fork처럼 브랜치·태그와 함께)와 바뀐 파일. 가져오기(fetch), 허용하면 당겨오기(pull), PC의 Fork에서 열기(단축키로도). 자동화 규칙에 '원격에 새 커밋이 있으면' 같은 조건을 더해요. 이 PC에 git이 있어야 해요.",
       "icon": "🍴",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "c2f0aa8c47255d5b26a6b1addb8c5339fe7d2e344f58ff8d3e14a574ffb10451",
-      "size": 79976,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fork-1.3.0.zip",
-      "signature": "MEQCIG/roPpV6Vw25GXOuHiNQBE6ocdSmsd+d8nTGNJR+xjMAiAtT+5c/B/sn4/LN4ezM5bvGbcr5aM58qAOn/Hq8JyquQ==",
+      "sha256": "a3e153b9799130e8d6c2daab964c6c3417c4c96063b3d99175dc3f2449bb8ae8",
+      "size": 80060,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/fork-1.3.1.zip",
+      "signature": "MEQCIG0P9R1up08QNCWvVlTsVuTwqHEvXzlJ4/PNlLykBf80AiAbcwS+pSiv03/cvqHFGY30hfsjs2hYSD5VmT+YEuQHdA==",
       "permissions": [
         "commands"
       ],
@@ -3001,5 +3001,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-14T01:56:40Z"
+  "updated": "2026-12-14T01:59:20Z"
 }
