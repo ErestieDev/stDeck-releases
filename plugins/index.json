@@ -142,6 +142,31 @@
       "released": "2026-12-14"
     },
     {
+      "id": "aws",
+      "name": "AWS",
+      "version": "1.0.0",
+      "description": "내 AWS 계정을 폰에서 봐요: 경보 상태인 CloudWatch 경보, 이번 달과 오늘의 비용(서비스별), 리전의 EC2 인스턴스와 EKS 클러스터. AWS API를 직접 읽어요. 액세스 키나 ~/.aws 프로필은 이 PC에만 있고 폰은 이름과 숫자만 받아요.",
+      "icon": "🟧",
+      "author": "stDeck",
+      "minAgent": "0.2.0",
+      "sha256": "cf3e834982c08b2a23d9051f69a6329c3394ef8674989ffd572fdaa87327c0bc",
+      "size": 68856,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/aws-1.0.0.zip",
+      "signature": "MEUCIQCd6+K8k8+8D2k6A6feuTTBnVUem39C2lqPmYSZY4vMuwIgWpzn/rATEh26wMc5TPcBkxNv4OE6ZHPTRz6t6mHpqfs=",
+      "category": "dev",
+      "tags": [
+        "aws",
+        "cloudwatch",
+        "alarms",
+        "cost explorer",
+        "ec2",
+        "eks",
+        "cloud"
+      ],
+      "added": "2026-12-16",
+      "released": "2026-12-16"
+    },
+    {
       "id": "azure-devops",
       "name": "Azure DevOps",
       "version": "1.0.0",
@@ -477,6 +502,34 @@
       "downloads": 1
     },
     {
+      "id": "confluence",
+      "name": "Confluence",
+      "version": "1.0.0",
+      "description": "Confluence 위젯. 나를 언급한 글과 내 페이지의 새 댓글, 최근 바뀐 페이지, 즐겨찾기를 보여주고 탭하면 PC 브라우저에서 열어요. Cloud와 Server·Data Center 모두 돼요. 사이트·계정·토큰은 이 PC에만 있어요.",
+      "icon": "📘",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "965654bb48bfbff8615960c6da209f65857a2a2929fb502f7deab01abd9b868b",
+      "size": 43568,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/confluence-1.0.0.zip",
+      "signature": "MEQCIDuk5Zm3ZWXznl6MjzhgsI6TYozKg0x9wsKgixB3W5AzAiAzJyofRXlSgSe5kpy8AglJX+zcRcCw7hbzfd6/tcSstA==",
+      "permissions": [
+        "launch"
+      ],
+      "category": "productivity",
+      "tags": [
+        "confluence",
+        "atlassian",
+        "wiki",
+        "mentions",
+        "컨플루언스",
+        "위키",
+        "멘션"
+      ],
+      "added": "2026-12-16",
+      "released": "2026-12-16"
+    },
+    {
       "id": "copilot",
       "name": "GitHub Copilot CLI",
       "version": "1.0.1",
@@ -759,6 +812,33 @@
       ],
       "added": "2026-12-14",
       "released": "2026-12-14"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "version": "1.0.0",
+      "description": "Figma 파일의 새 댓글과 최근 수정된 파일을 폰에서 봐요: 풀리지 않은 댓글(나를 언급한 댓글 표시), 새 댓글 수, 팀 프로젝트의 최근 파일과 썸네일. 탭하면 PC 브라우저에서 그 파일이나 댓글을 열어요. 토큰은 이 PC에만 있고 폰은 항목만 받아요.",
+      "icon": "🎨",
+      "author": "stDeck",
+      "minAgent": "1.0.11",
+      "sha256": "b06b6ce615debd479f0990d3998f312af8a295957f9df824cd5b246ae3f84f9a",
+      "size": 58486,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/figma-1.0.0.zip",
+      "signature": "MEUCIQC3edrFc8uzzSJ/qq9fSjmbEcLqd4t15VzNgdUw35nzpwIgL4PCpruLXTXJ336MfyvF25Cbc/JaX7rm3AXn38y0tmA=",
+      "permissions": [
+        "launch"
+      ],
+      "category": "productivity",
+      "tags": [
+        "figma",
+        "design",
+        "comments",
+        "피그마",
+        "디자인",
+        "댓글"
+      ],
+      "added": "2026-12-16",
+      "released": "2026-12-16"
     },
     {
       "id": "flashforge",
@@ -3448,5 +3528,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-15T07:45:13Z"
+  "updated": "2026-12-16T00:59:36Z"
 }
