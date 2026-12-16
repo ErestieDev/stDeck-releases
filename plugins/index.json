@@ -3042,6 +3042,31 @@
       "released": "2026-12-08"
     },
     {
+      "id": "synology",
+      "name": "시놀로지 NAS",
+      "version": "1.0.0",
+      "description": "시놀로지 NAS(DSM 7)를 폰에서 봐요: CPU·메모리·네트워크, 볼륨과 디스크 상태, Download Station 작업, Hyper Backup 결과. 공간이 모자라거나 디스크에 문제가 생기면 알려 줘요. 주소·계정·비밀번호는 이 PC에만 있고 폰은 숫자와 이름만 받아요.",
+      "icon": "🗄️",
+      "author": "stDeck",
+      "minAgent": "0.3.0",
+      "sha256": "146aec61f90c9ce5fda89a00ae8485c449c4c28dd5b68449affd3fa035b286f8",
+      "size": 75951,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/synology-1.0.0.zip",
+      "signature": "MEQCIHn7kIVKbgcHIs9qEhZ8FbDDPAcSOldcQOaYU9BBo9/jAiABdTKeRlXHTefoHzh8RuWc3a4DDJF6xU5l/ca4cFgBag==",
+      "category": "system",
+      "tags": [
+        "synology",
+        "nas",
+        "dsm",
+        "storage",
+        "raid",
+        "download station",
+        "hyper backup"
+      ],
+      "added": "2026-12-16",
+      "released": "2026-12-16"
+    },
+    {
       "id": "tailscale",
       "name": "Tailscale",
       "version": "1.0.0",
@@ -3561,5 +3586,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-16T04:13:21Z"
+  "updated": "2026-12-16T05:20:11Z"
 }
