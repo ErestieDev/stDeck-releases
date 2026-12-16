@@ -1991,15 +1991,15 @@
     {
       "id": "logitech",
       "name": "로지텍 기기",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "description": "로지텍 마우스, 키보드, 헤드셋의 배터리 잔량, 충전 상태, 남은 사용 시간을 폰에 보여줘요. G HUB가 없어도 무선 수신기(Unifying, Bolt, LIGHTSPEED)나 USB로 연결된 기기에는 직접 묻고(HID++, 읽기만 해요), 블루투스면 Windows가 아는 값을, G HUB가 켜져 있으면 G HUB의 값과 남은 시간도 읽어서 어떤 방식으로 연결돼 있든 보여줘요. 배터리가 정해 둔 값보다 줄면 알림을 보내고, 자동화 규칙에 '로지텍 배터리 부족' 조건을 더해요.",
       "icon": "🖱️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "2b9b2f69b8a4a014437a83d257c57d76141c44e2bb7cdfad2b50e5a2635df804",
-      "size": 43246,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.1.1.zip",
-      "signature": "MEYCIQDuipgILMSvnHJSCDhXCvVBENZHiOAwYjaZ0Tn+dtP9iQIhAN5NemgEmpZKM8e+uM9v8Zege2IUDoK6YGWp06TlS2fz",
+      "sha256": "8e83bc3fd09ddb23de189f5f0ca53f6d5938e53291be1b1dc93e68dec9620603",
+      "size": 43255,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.1.2.zip",
+      "signature": "MEUCIFxz8rraptY7hnogPid/Q6LFLMnLL034J0+OqoQxq2swAiEAq/9jdrO/r2nQkjYWatjm1naT5x2KQBugRmQt5D+VzRM=",
       "category": "system",
       "tags": [
         "logitech",
@@ -3639,5 +3639,5 @@
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPllvdVR1YmU8L3RpdGxlPjxwYXRoIGZpbGw9IiNGRjAwMDAiIGQ9Ik0yMy40OTggNi4xODZhMy4wMTYgMy4wMTYgMCAwIDAtMi4xMjItMi4xMzZDMTkuNTA1IDMuNTQ1IDEyIDMuNTQ1IDEyIDMuNTQ1cy03LjUwNSAwLTkuMzc3LjUwNUEzLjAxNyAzLjAxNyAwIDAgMCAuNTAyIDYuMTg2QzAgOC4wNyAwIDEyIDAgMTJzMCAzLjkzLjUwMiA1LjgxNGEzLjAxNiAzLjAxNiAwIDAgMCAyLjEyMiAyLjEzNmMxLjg3MS41MDUgOS4zNzYuNTA1IDkuMzc2LjUwNXM3LjUwNSAwIDkuMzc3LS41MDVhMy4wMTUgMy4wMTUgMCAwIDAgMi4xMjItMi4xMzZDMjQgMTUuOTMgMjQgMTIgMjQgMTJzMC0zLjkzLS41MDItNS44MTR6TTkuNTQ1IDE1LjU2OFY4LjQzMkwxNS44MTggMTJsLTYuMjczIDMuNTY4eiIvPjwvc3ZnPgo="
     }
   ],
-  "updated": "2026-12-16T06:07:32Z"
+  "updated": "2026-12-16T06:08:22Z"
 }
