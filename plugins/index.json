@@ -1965,26 +1965,31 @@
     {
       "id": "logitech",
       "name": "로지텍 기기",
-      "version": "1.0.2",
-      "description": "로지텍 G HUB가 아는 마우스, 키보드, 헤드셋의 배터리 잔량, 충전 상태, 남은 사용 시간을 폰에 보여줘요. 배터리가 정해 둔 값보다 줄면 알림을 보내고, 자동화 규칙에 '로지텍 배터리 부족' 조건을 더해요. 이 PC에 G HUB가 켜져 있어야 해요.",
+      "version": "1.1.0",
+      "description": "로지텍 마우스, 키보드, 헤드셋의 배터리 잔량, 충전 상태, 남은 사용 시간을 폰에 보여줘요. G HUB가 없어도 무선 수신기(Unifying, Bolt, LIGHTSPEED)나 USB로 연결된 기기에는 직접 묻고(HID++, 읽기만 해요), 블루투스면 Windows가 아는 값을, G HUB가 켜져 있으면 G HUB의 값과 남은 시간도 읽어서 어떤 방식으로 연결돼 있든 보여줘요. 배터리가 정해 둔 값보다 줄면 알림을 보내고, 자동화 규칙에 '로지텍 배터리 부족' 조건을 더해요.",
       "icon": "🖱️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "a8647c2b457c19d1c2162cfea5567a408cde0e2b3816e765c30e62f7a773b698",
-      "size": 17551,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.0.2.zip",
-      "signature": "MEQCIE929mzhqMxvD8hmaa77BSlzJWND6XGlhu6+2CjLr5TvAiBygTnltwi6I/V4o+AnE1GigWPtn0+NG08d7slppaAFHQ==",
+      "sha256": "66871719dc73b158d91fa341102fe76fd17136a9e29f3ae0d20cea5f771af5a5",
+      "size": 43263,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/logitech-1.1.0.zip",
+      "signature": "MEUCIE29+6+cCj7/KmW1nQrsKUh9cvt+GPZYw7Nhq4ZdnATSAiEAjx79gYxfNfq2+7s6qwwpOJQeA0mfwBLQ56qwptBN080=",
       "category": "system",
       "tags": [
         "logitech",
         "g hub",
+        "hid++",
+        "lightspeed",
+        "unifying",
+        "bolt",
         "battery",
         "mouse",
-        "headset"
+        "headset",
+        "bluetooth"
       ],
+      "downloads": 9,
       "added": "2026-12-08",
-      "released": "2026-12-09",
-      "downloads": 9
+      "released": "2026-12-16"
     },
     {
       "id": "lotto",
@@ -3556,5 +3561,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-16T03:56:43Z"
+  "updated": "2026-12-16T03:57:11Z"
 }
