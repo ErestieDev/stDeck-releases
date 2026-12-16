@@ -144,15 +144,15 @@
     {
       "id": "authenticator",
       "name": "인증기 (OTP)",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": "2단계 인증 코드(TOTP)를 태블릿에서 보고, 누르면 PC의 입력 칸에 코드를 입력해요. Chrome 'Authenticator' 확장의 백업 파일(.txt)이나 otpauth 주소로 계정을 넣어요. 비밀 키는 이 PC에만 암호화해 두고, 폰은 6자리 코드만 받아요.",
       "icon": "🔐",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "2325a7b26629e3e4cdf43a50adb2db0febdc9c9872a24b2b66ca0ae50727e2ec",
-      "size": 41559,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/authenticator-1.0.2.zip",
-      "signature": "MEQCIAaCQnKxyHEcdZrWM3UtbwK9pek7priF8pmyJaBnWFD6AiB/gzuTvBJkgDwGPKhB6togBQTgoh0aJx4+GiFuTOnYEA==",
+      "sha256": "487503712d6807553072da0468ba8cabd8778125bad7d821e9ecf6a87b0d8e84",
+      "size": 41666,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/authenticator-1.0.3.zip",
+      "signature": "MEQCIEpGhsvohShJaa4aJN6l0s1GgmmSri+ZwXl8cHCIKyBjAiAG1zFtb5wmDKAL4/y8ejv1vabQF5pM4AcgMh9mcx2nOw==",
       "permissions": [
         "input",
         "clipboard-write"
@@ -3561,5 +3561,5 @@
       "released": "2026-12-10"
     }
   ],
-  "updated": "2026-12-16T03:57:11Z"
+  "updated": "2026-12-16T04:13:21Z"
 }
