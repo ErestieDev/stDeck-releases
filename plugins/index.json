@@ -3324,26 +3324,26 @@
     {
       "id": "trackpad",
       "name": "트랙패드",
-      "version": "1.0.0",
-      "description": "폰을 PC의 트랙패드로 써요. 끌어서 포인터 이동, 탭해서 클릭, 길게 눌러 드래그, 가장자리 막대나 두 손가락으로 스크롤, 두 손가락 탭으로 오른쪽 클릭. Mac에서는 세·네 손가락 쓸기와 벌리기·오므리기도 돼요.",
+      "version": "1.1.0",
+      "description": "폰을 PC의 트랙패드로 써요. 끌어서 포인터 이동, 탭해서 클릭, 길게 눌러 드래그, 가장자리 막대나 두 손가락으로 스크롤, 두 손가락 탭으로 오른쪽 클릭. Mac에서는 세·네 손가락 쓸기와 벌리기·오므리기도 돼요. 1.1.0부터 태블릿 전면 카메라의 모션 마우스(양손 펴기로 켜고, 손가락으로 포인터를 움직여 집기로 클릭)도 받아요.",
       "icon": "🖱️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "69a6c100a3c1e37badf784ae95f46858293677db57b187cea7d0b5be0f3aabbd",
-      "size": 17734,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/trackpad/trackpad-1.0.0.zip",
-      "signature": "MEYCIQC8K5isQRtDgybQz2rbLQf2lPGeVLSZ9Pj2XfApQijuAgIhAKQzXQFN5RoeVZ4EdtAzAkHadDemqkeUll1LhEyg+DW1",
+      "sha256": "a913f31f7aa2018cab63d7aeb151ba8f77a77c074f706cc70975a7d895ff63fd",
+      "size": 20012,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/trackpad-1.1.0.zip",
+      "signature": "MEQCIH+TtEyW/FxKTQ3E40Md5cC2k9shpGiskgxqh6PCEE8tAiB5o2/ysGPF55mLcMHAGng04dbsn8HCpXpcbMCBN/vWIQ==",
       "permissions": [
         "input"
       ],
+      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPu2KuOueme2MqOuTnDwvdGl0bGU+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA0aDE2YTIgMiAwIDAgMSAyIDJ2MTJhMiAyIDAgMCAxIC0yIDJoLTE2YTIgMiAwIDAgMSAtMiAtMnYtMTJhMiAyIDAgMCAxIDIgLTJ6Ii8+PHBhdGggZD0iTTIgMTRoMjBtLTEwIDZ2LTYiLz48L2c+PC9zdmc+Cg==",
       "category": "system",
       "tags": [
         "mouse",
         "touchpad"
       ],
       "added": "2026-12-08",
-      "released": "2026-12-10",
-      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPu2KuOueme2MqOuTnDwvdGl0bGU+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA0aDE2YTIgMiAwIDAgMSAyIDJ2MTJhMiAyIDAgMCAxIC0yIDJoLTE2YTIgMiAwIDAgMSAtMiAtMnYtMTJhMiAyIDAgMCAxIDIgLTJ6Ii8+PHBhdGggZD0iTTIgMTRoMjBtLTEwIDZ2LTYiLz48L2c+PC9zdmc+Cg=="
+      "released": "2026-12-17"
     },
     {
       "id": "twitch",
@@ -3703,5 +3703,5 @@
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMTgwIj48dGl0bGU+WW91VHViZTwvdGl0bGU+PHBhdGggZmlsbD0iI0ZGMDAwMCIgZD0iTTI1MC4zNDYgMjguMDc1QTMyLjE4IDMyLjE4IDAgMCAwIDIyNy42OSA1LjQxOEMyMDcuODI0IDAgMTI3Ljg3IDAgMTI3Ljg3IDBTNDcuOTEyLjE2NCAyOC4wNDYgNS41ODJBMzIuMTggMzIuMTggMCAwIDAgNS4zOSAyOC4yNGMtNi4wMDkgMzUuMjk4LTguMzQgODkuMDg0LjE2NSAxMjIuOTdhMzIuMTggMzIuMTggMCAwIDAgMjIuNjU2IDIyLjY1N2MxOS44NjYgNS40MTggOTkuODIyIDUuNDE4IDk5LjgyMiA1LjQxOHM3OS45NTUgMCA5OS44Mi01LjQxOGEzMi4xOCAzMi4xOCAwIDAgMCAyMi42NTctMjIuNjU3YzYuMzM4LTM1LjM0OCA4LjI5MS04OS4xLS4xNjQtMTIzLjEzNCIvPjxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Im0xMDIuNDIxIDEyOC4wNmw2Ni4zMjgtMzguNDE4bC02Ni4zMjgtMzguNDE4eiIvPjwvc3ZnPgo="
     }
   ],
-  "updated": "2026-12-16T08:13:30Z"
+  "updated": "2026-12-17T02:13:14Z"
 }
