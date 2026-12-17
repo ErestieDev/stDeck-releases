@@ -3324,15 +3324,15 @@
     {
       "id": "trackpad",
       "name": "트랙패드",
-      "version": "1.1.0",
-      "description": "폰을 PC의 트랙패드로 써요. 끌어서 포인터 이동, 탭해서 클릭, 길게 눌러 드래그, 가장자리 막대나 두 손가락으로 스크롤, 두 손가락 탭으로 오른쪽 클릭. Mac에서는 세·네 손가락 쓸기와 벌리기·오므리기도 돼요. 1.1.0부터 태블릿 전면 카메라의 모션 마우스(양손 펴기로 켜고, 손가락으로 포인터를 움직여 집기로 클릭)도 받아요.",
+      "version": "1.2.0",
+      "description": "폰을 PC의 트랙패드로 써요. 끌어서 포인터 이동, 탭해서 클릭, 길게 눌러 드래그, 가장자리 막대나 두 손가락으로 스크롤, 두 손가락 탭으로 오른쪽 클릭. Mac에서는 세·네 손가락 쓸기와 벌리기·오므리기도 돼요. 1.1.0부터 태블릿 전면 카메라의 모션 마우스(양손 펴기로 켜고, 손가락으로 포인터를 움직여 집기로 클릭)도 받아요. 1.2.0부터는 모션 마우스 포인터를 1초에 약 120번 부드럽게 이어 그리고, 연결된 모니터 전체를 쓰며, 태블릿의 화면 보정을 위해 모니터 배치를 알려줘요.",
       "icon": "🖱️",
       "author": "stDeck",
       "minAgent": "0.3.0",
-      "sha256": "a913f31f7aa2018cab63d7aeb151ba8f77a77c074f706cc70975a7d895ff63fd",
-      "size": 20012,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/trackpad-1.1.0.zip",
-      "signature": "MEQCIH+TtEyW/FxKTQ3E40Md5cC2k9shpGiskgxqh6PCEE8tAiB5o2/ysGPF55mLcMHAGng04dbsn8HCpXpcbMCBN/vWIQ==",
+      "sha256": "3dc0c2402f1bfc612848248dd93701fb7ac646673beadfee38b980c3cb6647a3",
+      "size": 26433,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/trackpad-1.2.0.zip",
+      "signature": "MEUCIFwX5IYLlSIrPgT2V8TsQ/8dYysWrxDpKF9d+zOJ+1INAiEA1qLuJBird3cAkaofwi/KthrK+9xZrBDMQ35uFI65a+Q=",
       "permissions": [
         "input"
       ],
@@ -3703,5 +3703,5 @@
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMTgwIj48dGl0bGU+WW91VHViZTwvdGl0bGU+PHBhdGggZmlsbD0iI0ZGMDAwMCIgZD0iTTI1MC4zNDYgMjguMDc1QTMyLjE4IDMyLjE4IDAgMCAwIDIyNy42OSA1LjQxOEMyMDcuODI0IDAgMTI3Ljg3IDAgMTI3Ljg3IDBTNDcuOTEyLjE2NCAyOC4wNDYgNS41ODJBMzIuMTggMzIuMTggMCAwIDAgNS4zOSAyOC4yNGMtNi4wMDkgMzUuMjk4LTguMzQgODkuMDg0LjE2NSAxMjIuOTdhMzIuMTggMzIuMTggMCAwIDAgMjIuNjU2IDIyLjY1N2MxOS44NjYgNS40MTggOTkuODIyIDUuNDE4IDk5LjgyMiA1LjQxOHM3OS45NTUgMCA5OS44Mi01LjQxOGEzMi4xOCAzMi4xOCAwIDAgMCAyMi42NTctMjIuNjU3YzYuMzM4LTM1LjM0OCA4LjI5MS04OS4xLS4xNjQtMTIzLjEzNCIvPjxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Im0xMDIuNDIxIDEyOC4wNmw2Ni4zMjgtMzguNDE4bC02Ni4zMjgtMzguNDE4eiIvPjwvc3ZnPgo="
     }
   ],
-  "updated": "2026-12-17T02:13:14Z"
+  "updated": "2026-12-17T03:19:04Z"
 }
