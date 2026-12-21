@@ -3507,19 +3507,20 @@
     {
       "id": "window-layouts",
       "name": "창 배치 프리셋",
-      "version": "1.3.1",
-      "description": "'코딩', '회의'처럼 이름을 붙인 창 배치를 한 번에 되살려요. 설정 카드에서 지금 화면의 창 배치(모니터, 위치, 최대화)를 저장하고, 위젯 버튼이나 단축키로 적용해요. 꺼져 있는 앱은 먼저 켜고(저장할 때 찾은 앱, 또는 정한 단축키) 창이 뜨면 옮겨요. 웹 페이지도 넣을 수 있어요: 열려 있지 않으면 기본 브라우저로 열고(주소 여러 개는 한 창의 탭으로) 그 창을 옮기고, 그 창을 기억해 다시 열지 않아요. 관리자 권한으로 실행 중인 창은 옮기지 못해 건너뛰어요. Windows만.",
+      "version": "1.4.0",
+      "description": "'코딩', '회의'처럼 이름을 붙인 창 배치를 한 번에 되살려요. 설정 카드에서 지금 화면의 창 배치(모니터, 위치, 최대화)를 저장하고, 위젯 버튼이나 단축키로 적용해요. 꺼져 있는 앱은 먼저 켜고(저장할 때 찾은 앱, 또는 정한 단축키) 창이 뜨면 옮겨요. 웹 페이지도 넣을 수 있어요: 열려 있지 않으면 기본 브라우저의 새 창으로 열고(주소 여러 개는 그 창의 탭으로) 그 창을 옮기고, 기억해 두어 다시 열지 않아요(평소 쓰던 창과 섞이지 않아요). 관리자 권한으로 실행 중인 창은 옮기지 못해 건너뛰어요. Windows만.",
       "icon": "🪟",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "19d2425107e76f5be853bdb53d777fb9a82c1a726a40342967acf29c75a45fde",
-      "size": 60823,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/window-layouts-1.3.1.zip",
-      "signature": "MEUCICpGkcEkHQwdeaC2wdydwLZ6fqnwxrAr/dRvT2iMzkzhAiEA8ZT+FIQFrTD6J1hRc7fjfR/8dgepC79HLvaUIt/c2h4=",
+      "sha256": "98bf26b1a612f89a1ab6016ffbcc22482c4074f414ca54292925a0b66811c3a2",
+      "size": 63761,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/window-layouts-1.4.0.zip",
+      "signature": "MEQCIEaNc1DVaTMq2k7+84Zvd5BafBMak9R/d/hPoO8PTBuCAiB7X405DnS4RXYeOOGtXR+FL8lb67oT7C5WlOAVql6OYA==",
       "permissions": [
         "system-control",
         "launch"
       ],
+      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPuywvSDrsLDsuZgg7ZSE66as7IWLPC90aXRsZT48ZyBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00IDNoNWExIDEgMCAwIDEgMSAxdjVhMSAxIDAgMCAxIC0xIDFoLTVhMSAxIDAgMCAxIC0xIC0xdi01YTEgMSAwIDAgMSAxIC0xeiIvPjxwYXRoIGQ9Ik0xNSAzaDVhMSAxIDAgMCAxIDEgMXY1YTEgMSAwIDAgMSAtMSAxaC01YTEgMSAwIDAgMSAtMSAtMXYtNWExIDEgMCAwIDEgMSAtMXoiLz48cGF0aCBkPSJNMTUgMTRoNWExIDEgMCAwIDEgMSAxdjVhMSAxIDAgMCAxIC0xIDFoLTVhMSAxIDAgMCAxIC0xIC0xdi01YTEgMSAwIDAgMSAxIC0xeiIvPjxwYXRoIGQ9Ik00IDE0aDVhMSAxIDAgMCAxIDEgMXY1YTEgMSAwIDAgMSAtMSAxaC01YTEgMSAwIDAgMSAtMSAtMXYtNWExIDEgMCAwIDEgMSAtMXoiLz48L2c+PC9zdmc+Cg==",
       "platforms": [
         "windows"
       ],
@@ -3534,8 +3535,7 @@
         "창 배치"
       ],
       "added": "2026-12-14",
-      "released": "2026-12-15",
-      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPuywvSDrsLDsuZgg7ZSE66as7IWLPC90aXRsZT48ZyBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik00IDNoNWExIDEgMCAwIDEgMSAxdjVhMSAxIDAgMCAxIC0xIDFoLTVhMSAxIDAgMCAxIC0xIC0xdi01YTEgMSAwIDAgMSAxIC0xeiIvPjxwYXRoIGQ9Ik0xNSAzaDVhMSAxIDAgMCAxIDEgMXY1YTEgMSAwIDAgMSAtMSAxaC01YTEgMSAwIDAgMSAtMSAtMXYtNWExIDEgMCAwIDEgMSAtMXoiLz48cGF0aCBkPSJNMTUgMTRoNWExIDEgMCAwIDEgMSAxdjVhMSAxIDAgMCAxIC0xIDFoLTVhMSAxIDAgMCAxIC0xIC0xdi01YTEgMSAwIDAgMSAxIC0xeiIvPjxwYXRoIGQ9Ik00IDE0aDVhMSAxIDAgMCAxIDEgMXY1YTEgMSAwIDAgMSAtMSAxaC01YTEgMSAwIDAgMSAtMSAtMXYtNWExIDEgMCAwIDEgMSAtMXoiLz48L2c+PC9zdmc+Cg=="
+      "released": "2026-12-21"
     },
     {
       "id": "windows-notifications",
@@ -3703,5 +3703,5 @@
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMTgwIj48dGl0bGU+WW91VHViZTwvdGl0bGU+PHBhdGggZmlsbD0iI0ZGMDAwMCIgZD0iTTI1MC4zNDYgMjguMDc1QTMyLjE4IDMyLjE4IDAgMCAwIDIyNy42OSA1LjQxOEMyMDcuODI0IDAgMTI3Ljg3IDAgMTI3Ljg3IDBTNDcuOTEyLjE2NCAyOC4wNDYgNS41ODJBMzIuMTggMzIuMTggMCAwIDAgNS4zOSAyOC4yNGMtNi4wMDkgMzUuMjk4LTguMzQgODkuMDg0LjE2NSAxMjIuOTdhMzIuMTggMzIuMTggMCAwIDAgMjIuNjU2IDIyLjY1N2MxOS44NjYgNS40MTggOTkuODIyIDUuNDE4IDk5LjgyMiA1LjQxOHM3OS45NTUgMCA5OS44Mi01LjQxOGEzMi4xOCAzMi4xOCAwIDAgMCAyMi42NTctMjIuNjU3YzYuMzM4LTM1LjM0OCA4LjI5MS04OS4xLS4xNjQtMTIzLjEzNCIvPjxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Im0xMDIuNDIxIDEyOC4wNmw2Ni4zMjgtMzguNDE4bC02Ni4zMjgtMzguNDE4eiIvPjwvc3ZnPgo="
     }
   ],
-  "updated": "2026-12-17T07:03:24Z"
+  "updated": "2026-12-21T06:45:23Z"
 }
