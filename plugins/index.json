@@ -3507,15 +3507,15 @@
     {
       "id": "window-layouts",
       "name": "창 배치 프리셋",
-      "version": "1.6.0",
-      "description": "'코딩', '회의'처럼 이름을 붙인 창 배치를 한 번에 되살려요. 설정 카드에서 지금 화면의 창 배치(모니터, 위치, 최대화)를 저장하고, 위젯 버튼이나 단축키로 적용해요. 꺼져 있는 앱은 먼저 켜고 창이 뜨면 옮겨요. 웹 페이지도 넣을 수 있어요: 열린 브라우저 창들의 탭을 살펴 어디에도 없는 주소만 그 페이지의 창에 탭으로 열고, 하나도 열려 있지 않으면 새 창으로 열어 옮겨요. 관리자 권한으로 실행 중인 창은 옮기지 못해 건너뛰어요. Windows만.",
+      "version": "1.7.0",
+      "description": "'코딩', '회의'처럼 이름을 붙인 창 배치를 한 번에 되살려요. 설정 카드에서 지금 화면의 창 배치(모니터, 위치, 최대화)를 저장하고, 위젯 버튼이나 단축키로 적용해요. 꺼져 있는 앱은 먼저 켜고 창이 뜨면 옮겨요. 웹 페이지도 넣을 수 있어요: 열린 브라우저 창들의 탭을 살펴 어디에도 없는 주소만 그 페이지의 창에 탭으로 열고(탭 제목은 평소 둘러볼 때 배워요), 하나도 없으면 새 창으로 열어 옮겨요. 관리자 권한으로 실행 중인 창은 건너뛰어요. Windows만.",
       "icon": "🪟",
       "author": "stDeck",
       "minAgent": "1.0.11",
-      "sha256": "fbc298e1a214b4e65e8cd575f7bf2c48f00e7a6e27dc645a0c7f71816aa8fa0f",
-      "size": 87162,
-      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/window-layouts-1.6.0.zip",
-      "signature": "MEUCIAS5b9JtNSg6Ua6pvo0cSO0sU6LOEM6FsR/y4DLAdwOGAiEAsaWAFKhm+0P0OgDUaHxtObD2W2PLS0gIWkqesC5PAlM=",
+      "sha256": "3e99b88122328c84f1d628132a890056e7212665736c76e9439c700a1a890671",
+      "size": 89438,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/window-layouts-1.7.0.zip",
+      "signature": "MEUCIBKgzYya1O3wWe3SmbEjN8BOgtfjIP68kPiXz3RJvWspAiEAiOhtG43YLAxTf6+fbI4ARLSnhtOmv54oh3MJPeUxA9g=",
       "permissions": [
         "system-control",
         "launch"
@@ -3703,5 +3703,5 @@
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMTgwIj48dGl0bGU+WW91VHViZTwvdGl0bGU+PHBhdGggZmlsbD0iI0ZGMDAwMCIgZD0iTTI1MC4zNDYgMjguMDc1QTMyLjE4IDMyLjE4IDAgMCAwIDIyNy42OSA1LjQxOEMyMDcuODI0IDAgMTI3Ljg3IDAgMTI3Ljg3IDBTNDcuOTEyLjE2NCAyOC4wNDYgNS41ODJBMzIuMTggMzIuMTggMCAwIDAgNS4zOSAyOC4yNGMtNi4wMDkgMzUuMjk4LTguMzQgODkuMDg0LjE2NSAxMjIuOTdhMzIuMTggMzIuMTggMCAwIDAgMjIuNjU2IDIyLjY1N2MxOS44NjYgNS40MTggOTkuODIyIDUuNDE4IDk5LjgyMiA1LjQxOHM3OS45NTUgMCA5OS44Mi01LjQxOGEzMi4xOCAzMi4xOCAwIDAgMCAyMi42NTctMjIuNjU3YzYuMzM4LTM1LjM0OCA4LjI5MS04OS4xLS4xNjQtMTIzLjEzNCIvPjxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Im0xMDIuNDIxIDEyOC4wNmw2Ni4zMjgtMzguNDE4bC02Ni4zMjgtMzguNDE4eiIvPjwvc3ZnPgo="
     }
   ],
-  "updated": "2026-12-22T00:53:40Z"
+  "updated": "2026-12-22T02:52:18Z"
 }
