@@ -394,20 +394,21 @@
     {
       "id": "clipboard-history",
       "name": "클립보드 기록",
-      "version": "1.0.0",
-      "description": "PC(Windows)에서 최근 복사한 텍스트 10개를 폰에 보여주고, 탭하면 다시 복사하거나 붙여넣어요. 메모리에만 두고, 비공개로 표시된 복사는 건너뛰어요. 위젯에서 켜기 전에는 아무것도 기록하지 않아요.",
+      "version": "1.1.0",
+      "description": "PC(Windows)에서 복사한 텍스트와 그림(스크린샷 등)을 폰에 보여주고, 탭하면 다시 복사하거나 붙여넣어요. 자주 쓰는 항목은 길게 눌러 맨 위에 고정해요. 목록은 메모리에만 두고, 고정한 항목만 PC에 암호화해 저장해요. 비공개로 표시된 복사는 건너뛰고, 위젯에서 켜기 전에는 아무것도 기록하지 않아요.",
       "icon": "📋",
       "author": "stDeck",
       "minAgent": "0.2.0",
-      "sha256": "6dd1e25c725fe3493917cb8464702e99f6fb9f3acc13c195320c2784f6c2ff0b",
-      "size": 13101,
-      "url": "https://raw.githubusercontent.com/ErestieDev/stDeck-releases/main/plugins/clipboard-history/clipboard-history-1.0.0.zip",
-      "signature": "MEUCIEa2R++jYkunJV/PsS/dAOPdXlax48KeqWRWKmheVBBkAiEAmfko7ECHUcJCunA1RpvmX2FDFuMTgCBKoIWnQNZyFFE=",
+      "sha256": "aa9bd38ba4025efcbed785785e68acb19058cacfbe76f7b36bfa2d4e8dea6a34",
+      "size": 29191,
+      "url": "https://github.com/ErestieDev/stDeck-releases/releases/download/plugins/clipboard-history-1.1.0.zip",
+      "signature": "MEUCIGqNznjK0xCHFaYj+1WCbfh/YT6i69EsxcpKEf4YJIIkAiEA0YJWwSoGWjtjjydZq1SeFeCIr3Ahi8Go20SIm5EZAmI=",
       "permissions": [
         "clipboard-read",
         "clipboard-write",
         "input"
       ],
+      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPu2BtOumveuztOuTnCDquLDroZ08L3RpdGxlPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTkgMmg2YTEgMSAwIDAgMSAxIDF2MmExIDEgMCAwIDEgLTEgMWgtNmExIDEgMCAwIDEgLTEgLTF2LTJhMSAxIDAgMCAxIDEgLTF6Ii8+PHBhdGggZD0iTTE2IDRoMmEyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINmEyIDIgMCAwIDEtMi0yVjZhMiAyIDAgMCAxIDItMmgybTQgN2g0bS00IDVoNG0tOC01aC4wMU04IDE2aC4wMSIvPjwvZz48L3N2Zz4K",
       "platforms": [
         "windows"
       ],
@@ -415,11 +416,12 @@
       "tags": [
         "clipboard",
         "copy",
-        "paste"
+        "paste",
+        "screenshot",
+        "pin"
       ],
       "added": "2026-12-08",
-      "released": "2026-12-08",
-      "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHRpdGxlPu2BtOumveuztOuTnCDquLDroZ08L3RpdGxlPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTkgMmg2YTEgMSAwIDAgMSAxIDF2MmExIDEgMCAwIDEgLTEgMWgtNmExIDEgMCAwIDEgLTEgLTF2LTJhMSAxIDAgMCAxIDEgLTF6Ii8+PHBhdGggZD0iTTE2IDRoMmEyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINmEyIDIgMCAwIDEtMi0yVjZhMiAyIDAgMCAxIDItMmgybTQgN2g0bS00IDVoNG0tOC01aC4wMU04IDE2aC4wMSIvPjwvZz48L3N2Zz4K"
+      "released": "2026-12-30"
     },
     {
       "id": "clockify",
@@ -3704,5 +3706,5 @@
       "logo": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMTgwIj48dGl0bGU+WW91VHViZTwvdGl0bGU+PHBhdGggZmlsbD0iI0ZGMDAwMCIgZD0iTTI1MC4zNDYgMjguMDc1QTMyLjE4IDMyLjE4IDAgMCAwIDIyNy42OSA1LjQxOEMyMDcuODI0IDAgMTI3Ljg3IDAgMTI3Ljg3IDBTNDcuOTEyLjE2NCAyOC4wNDYgNS41ODJBMzIuMTggMzIuMTggMCAwIDAgNS4zOSAyOC4yNGMtNi4wMDkgMzUuMjk4LTguMzQgODkuMDg0LjE2NSAxMjIuOTdhMzIuMTggMzIuMTggMCAwIDAgMjIuNjU2IDIyLjY1N2MxOS44NjYgNS40MTggOTkuODIyIDUuNDE4IDk5LjgyMiA1LjQxOHM3OS45NTUgMCA5OS44Mi01LjQxOGEzMi4xOCAzMi4xOCAwIDAgMCAyMi42NTctMjIuNjU3YzYuMzM4LTM1LjM0OCA4LjI5MS04OS4xLS4xNjQtMTIzLjEzNCIvPjxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Im0xMDIuNDIxIDEyOC4wNmw2Ni4zMjgtMzguNDE4bC02Ni4zMjgtMzguNDE4eiIvPjwvc3ZnPgo="
     }
   ],
-  "updated": "2026-12-22T07:04:05Z"
+  "updated": "2026-12-30T06:44:09Z"
 }
